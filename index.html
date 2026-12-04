@@ -6,7 +6,7 @@
 <title>Prudhvi Raj — Audio / Video / Image AI Expert &amp; AI Builder</title>
 <meta name="description" content="Prudhvi Raj — multimodal AI data expert and builder. Audio, video and image QA for large models, Telugu localization, and shipped apps like Clipper and SpawnScore.">
 <meta property="og:title" content="Prudhvi Raj — Audio / Video / Image AI Expert">
-<meta property="og:description" content="Multimodal AI data expert & builder. Ex-Amazon AGI, AI Tutor at SpaceXAI.">
+<meta property="og:description" content="Multimodal AI data expert & builder. Ex-Amazon AGI, AI Tutor at SpaceXSI.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%23ffd21f%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27%3EPR%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,8 +53,9 @@ nav .cta:hover{background:var(--accent)}
 .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
 .status{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--muted);
   padding:7px 14px;border:1px solid var(--line2);border-radius:999px;background:var(--bg2)}
-.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;position:relative;flex:none}
+.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#22c55e;animation:pulse 2s infinite;will-change:transform,opacity}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}70%,100%{transform:scale(2.6);opacity:0}}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(52px,9vw,124px);line-height:.92;letter-spacing:-.045em;margin:26px 0 22px}
 h1 .grad{background:linear-gradient(100deg,var(--accent) 10%,var(--accent2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{font-family:var(--display);font-size:clamp(20px,2.4vw,28px);color:var(--muted);font-weight:500;display:grid}
@@ -79,8 +80,7 @@ h1 .grad{background:linear-gradient(100deg,var(--accent) 10%,var(--accent2) 90%)
   -webkit-mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%);
   mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%)}
 .portrait .aura{position:absolute;inset:-18%;z-index:0;background:url(photo.jpg) 50% 25%/cover;filter:blur(40px) saturate(1.4) brightness(.4);
-  opacity:0;transform:scale(1.08);transition:opacity 1.2s ease;animation:breathe 9s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.16) translateY(-2%)}}
+  opacity:0;transform:scale(1.08);transition:opacity 1.2s ease}
 .portrait .fx{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.2s ease;
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),
@@ -88,7 +88,7 @@ h1 .grad{background:linear-gradient(100deg,var(--accent) 10%,var(--accent2) 90%)
     linear-gradient(200deg,rgba(255,159,28,.10),transparent 45%);
   mix-blend-mode:screen}
 .portrait.has-photo .aura,.portrait.has-photo .fx,.portrait.photo-ready img{opacity:1}
-.portrait canvas.px{position:absolute;inset:0;width:100%;height:100%;z-index:1;transition:opacity 1.1s ease;
+.portrait canvas.px{position:absolute;inset:0;width:100%;height:100%;z-index:1;image-rendering:pixelated;transition:opacity 1.1s ease;
   -webkit-mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%);
   mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%)}
 .portrait.photo-ready canvas.px{opacity:0}
@@ -298,7 +298,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
       <div class="status reveal"><span class="dot"></span>Hyderabad, India · Open to opportunities</div>
       <h1 class="reveal">Prudhvi<br><span class="grad">Raj.</span></h1>
       <div class="role reveal"><span class="role-sizer" id="roleSizer" aria-hidden="true"></span><span class="role-live">I'm <span class="typed" id="typed">an Audio, Video &amp; Image AI Expert</span><span class="caret"></span></span></div>
-      <p class="lede reveal">I create and review the multimodal training data that teaches large models to see, hear and speak — and as an AI builder, I ship AI-powered apps for desktop and Android. 6+ years across Amazon AGI and SpaceXAI.</p>
+      <p class="lede reveal">I create and review the multimodal training data that teaches large models to see, hear and speak — and as an AI builder, I ship AI-powered apps for desktop and Android. 6+ years across Amazon AGI and SpaceXSI.</p>
       <div class="btns reveal">
         <a href="#projects" class="btn primary">View my work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -312,7 +312,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
         <div class="aura" aria-hidden="true"></div>
         <img src="photo.jpg" alt="Portrait of Prudhvi Raj" id="photo" onerror="this.remove()">
         <div class="fx" aria-hidden="true"></div>
-        <div class="tag"><b>Prudhvi Raj</b><span>AI Tutor @ SpaceXAI</span></div>
+        <div class="tag"><b>Prudhvi Raj</b><span>AI Tutor @ SpaceXSI</span></div>
       </div>
       <div class="float-chip a"><i>🎧</i>Grok Voice QA lead</div>
     </div>
@@ -333,15 +333,15 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
         <div class="wave" id="wave" aria-hidden="true"></div>
       </div>
       <div class="cell accent reveal">
-        <div class="stat" data-count="30">0<sup>+</sup></div>
+        <div class="stat" data-count="30">30<sup>+</sup></div>
         <div class="stat-label">Annotators led at Amazon AGI</div>
       </div>
       <div class="cell reveal">
-        <div class="stat" data-count="6">0<sup>+</sup></div>
+        <div class="stat" data-count="6">6<sup>+</sup></div>
         <div class="stat-label">Years in AI data &amp; QA</div>
       </div>
       <div class="cell reveal">
-        <div class="stat" data-count="4">0</div>
+        <div class="stat" data-count="4">4</div>
         <div class="stat-label">Grok products shipped on</div>
       </div>
       <div class="cell reveal">
@@ -375,7 +375,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
       <article class="job reveal">
         <div>
           <div class="when">2024 — Present</div>
-          <div class="co">SpaceXAI</div>
+          <div class="co">SpaceXSI</div>
           <div class="title">AI Tutor</div>
           <div class="now"><span class="dot"></span>Current role</div>
         </div>
@@ -471,21 +471,21 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
 
       <article class="proj reveal">
         <div class="visual v-spawn">
-          <div class="search">⌕ <span class="q">open world rpg</span></div>
-          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#7c3aed,#db2777)"></div><div class="meta"><b>Critic &amp; community ratings</b><small>RPG · Action · 2025</small></div><div class="score" style="background:#22c55e">94</div></div>
-          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#0ea5e9,#22d3ee)"></div><div class="meta"><b>Watch trailers</b><small>Adventure · 2024</small></div><div class="score" style="background:var(--accent)">87</div></div>
+          <div class="search">⌕ <span class="q">top rated this year</span></div>
+          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#7c3aed,#db2777)"></div><div class="meta"><b>IMDb · Rotten Tomatoes · Metacritic</b><small>Game · Action · 2025</small></div><div class="score" style="background:#22c55e">94</div></div>
+          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#0ea5e9,#22d3ee)"></div><div class="meta"><b>Movies too: Telugu to Hollywood</b><small>Movie · Thriller · 2025</small></div><div class="score" style="background:var(--accent)">87</div></div>
           <div class="game"><div class="cover" style="background:linear-gradient(135deg,#f97316,#facc15)"></div><div class="meta"><b>Your play lists &amp; reviews</b><small>Strategy · 2023</small></div><div class="score" style="background:var(--accent2)">79</div></div>
         </div>
         <div class="info">
           <div class="num">PROJECT 03 · Web app</div>
           <h3>SpawnScore</h3>
-          <div class="sub">Video Game Ratings Platform</div>
-          <p class="desc">An IMDb-style game database for players.</p>
+          <div class="sub">Game &amp; Movie Ratings Platform</div>
+          <p class="desc">Ad-free game and movie ratings, all in one place.</p>
           <ul class="feat">
-            <li>Browse and search games with critic and community ratings</li>
-            <li>Watch trailers and find where to buy each game</li>
-            <li>Keep your own ratings, reviews and play lists, plus community rankings</li>
-            <li>Sign in with email or Google, with your own profile and avatar</li>
+            <li>Combines IMDb, Rotten Tomatoes, Metacritic and other scores, so you don't have to check several sites</li>
+            <li>Games plus Telugu, Hindi, Tamil, Malayalam, Korean, Hollywood and many more film industries</li>
+            <li>Trailers, top-rated and upcoming lists, and the latest gaming news</li>
+            <li>Keep your own ratings, reviews and lists; sign in with email or Google</li>
           </ul>
           <div class="foot">
             <a class="linkout" href="https://spawnscore.in" target="_blank" rel="noopener">Visit spawnscore.in ↗</a>
@@ -583,32 +583,45 @@ document.getElementById('yr').textContent=new Date().getFullYear();
   const img=document.getElementById('photo'); if(!img) return;
   const card=img.parentNode;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Draws every particle straight into one pixel buffer per frame (one upload, no per-square
+  // canvas calls), and copies particles that have landed into a base layer so they are never recomputed.
   function assemble(){
-    const r=card.getBoundingClientRect(),W=r.width,H=r.height,dpr=Math.min(devicePixelRatio||1,2);
-    const step=W<320?3:4,cols=Math.ceil(W/step),rows=Math.ceil(H/step);
+    const r=card.getBoundingClientRect(),W=Math.round(r.width),H=Math.round(r.height);
+    const step=4,cols=Math.ceil(W/step),rows=Math.ceil(H/step),N=cols*rows;
     const off=document.createElement('canvas');off.width=cols;off.height=rows;
     const o=off.getContext('2d',{willReadFrequently:true});
     const sc=Math.max(cols/img.naturalWidth,rows/img.naturalHeight),dw=img.naturalWidth*sc,dh=img.naturalHeight*sc;
     o.filter='contrast(1.06) saturate(.85) brightness(.92)';
     o.drawImage(img,(cols-dw)*.5,(rows-dh)*.2,dw,dh);
     let data;try{data=o.getImageData(0,0,cols,rows).data}catch(e){return false}
-    const cv=document.createElement('canvas');cv.className='px';cv.width=W*dpr;cv.height=H*dpr;
-    img.after(cv);const ctx=cv.getContext('2d');ctx.scale(dpr,dpr);
-    const P=[];let maxD=0;
-    for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
-      const i=(y*cols+x)*4,tx=x*step,ty=y*step,a=Math.random()*Math.PI*2,rad=(.35+Math.random()*.9)*Math.max(W,H);
-      const d=(ty/H)*900+Math.random()*1100;if(d>maxD)maxD=d;
-      P.push({tx,ty,sx:W/2+Math.cos(a)*rad,sy:H*.4+Math.sin(a)*rad,d,c:'rgb('+data[i]+','+data[i+1]+','+data[i+2]+')'});
+    const cv=document.createElement('canvas');cv.className='px';cv.width=W;cv.height=H;
+    img.after(cv);const ctx=cv.getContext('2d');
+    const out=ctx.createImageData(W,H),buf=new Uint32Array(out.data.buffer),base=new Uint32Array(W*H);
+    const sx=new Float32Array(N),sy=new Float32Array(N),tx=new Uint16Array(N),ty=new Uint16Array(N),
+          del=new Float32Array(N),col=new Uint32Array(N),done=new Uint8Array(N);
+    let maxD=0,R=Math.max(W,H);
+    for(let y=0,k=0;y<rows;y++)for(let x=0;x<cols;x++,k++){
+      const i=k*4,a=Math.random()*6.2832,rad=(.35+Math.random()*.9)*R;
+      tx[k]=x*step;ty[k]=y*step;sx[k]=W/2+Math.cos(a)*rad;sy[k]=H*.4+Math.sin(a)*rad;
+      del[k]=(y/rows)*900+Math.random()*1100;if(del[k]>maxD)maxD=del[k];
+      col[k]=(255<<24|data[i+2]<<16|data[i+1]<<8|data[i])>>>0;
+    }
+    function block(dst,x,y,s,c){
+      if(x>=W||y>=H||x+s<=0||y+s<=0)return;
+      const x0=x<0?0:x,x1=Math.min(W,x+s),y1=Math.min(H,y+s);
+      for(let yy=y<0?0:y;yy<y1;yy++)dst.fill(c,yy*W+x0,yy*W+x1);
     }
     const DUR=1900,t0=performance.now();
     (function frame(now){
-      const el=now-t0;ctx.clearRect(0,0,W,H);
-      for(const p of P){
-        let t=(el-p.d)/DUR;if(t<=0)continue;if(t>1)t=1;
-        const e=1-Math.pow(1-t,4),sz=step*(.35+.65*e)+(t===1?.6:0);
-        ctx.globalAlpha=Math.min(1,t*2.2);ctx.fillStyle=p.c;
-        ctx.fillRect(p.sx+(p.tx-p.sx)*e,p.sy+(p.ty-p.sy)*e,sz,sz);
+      const el=now-t0;buf.set(base);
+      for(let k=0;k<N;k++){
+        if(done[k])continue;
+        let t=(el-del[k])/DUR;if(t<=0)continue;
+        if(t>=1){done[k]=1;block(base,tx[k],ty[k],step,col[k]);block(buf,tx[k],ty[k],step,col[k]);continue}
+        const e=1-Math.pow(1-t,4),s=1+((step-1)*e+.5|0);
+        block(buf,(sx[k]+(tx[k]-sx[k])*e)|0,(sy[k]+(ty[k]-sy[k])*e)|0,s,col[k]);
       }
+      ctx.putImageData(out,0,0);
       if(el<maxD+DUR)requestAnimationFrame(frame);
       else{card.classList.add('photo-ready');setTimeout(()=>cv.remove(),1300)}
     })(t0);
@@ -618,7 +631,7 @@ document.getElementById('yr').textContent=new Date().getFullYear();
     card.classList.add('has-photo');
     if(reduce){card.classList.add('photo-ready');return}
     const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();
-      setTimeout(()=>{if(!assemble())card.classList.add('photo-ready')},250)}},{threshold:.35});
+      (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{if(!assemble())card.classList.add('photo-ready')},200))}},{threshold:.35});
     io.observe(card);
   }
   if(img.complete&&img.naturalWidth)start();else img.addEventListener('load',start);

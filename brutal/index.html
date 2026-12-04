@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%23ffd21f%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27%3EPR%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prudhvi Raj — AI Expert & Builder</title>
+<meta name="description" content="Prudhvi Raj — Audio, video and image AI expert, multilingual QA lead and AI builder. Ex-Amazon AGI, AI Tutor at SpaceXSI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff8e7;--ink:#111;--pink:#ff5ca8;--lime:#c6f432;--blue:#4d7cff;--sun:#ffd21f;--orange:#ff7a1a;--lilac:#b69cff;
+  --b:3px solid var(--ink);--sh:6px 6px 0 var(--ink);--sh2:10px 10px 0 var(--ink);
+  --head:'Archivo Black',Impact,sans-serif;--body:'DM Sans',system-ui,sans-serif;--mono:'Space Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;
+  background-image:radial-gradient(rgba(17,17,17,.13) 1.2px,transparent 1.2px);background-size:22px 22px}
+a{color:inherit;text-decoration:none}
+main,header{overflow-x:clip}
+::selection{background:var(--pink);color:#fff}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+
+/* nav */
+.nav{position:sticky;top:14px;z-index:20;margin-top:14px}
+.nav .in{display:flex;justify-content:space-between;align-items:center;background:#fff;border:var(--b);border-radius:16px;box-shadow:var(--sh);padding:10px 12px 10px 18px}
+.logo{font-family:var(--head);font-size:20px}
+.logo span{background:var(--sun);padding:0 6px;border:2px solid var(--ink);border-radius:6px;margin-left:4px}
+.nav nav{display:flex;gap:6px}
+.nav nav a{font-weight:700;padding:8px 12px;border-radius:10px;border:2px solid transparent}
+.nav nav a:hover{border-color:var(--ink);background:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:12px 20px;border:var(--b);border-radius:12px;box-shadow:var(--sh);background:#fff;transition:transform .12s,box-shadow .12s;cursor:pointer}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.btn:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--ink)}
+.btn.pink{background:var(--pink);color:#fff}.btn.lime{background:var(--lime)}.btn.sun{background:var(--sun)}
+.nav .btn{padding:8px 14px;box-shadow:4px 4px 0 var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:center;padding:70px 0 60px}
+.hello{display:inline-block;background:var(--lime);border:var(--b);border-radius:999px;padding:6px 16px;font-weight:700;box-shadow:4px 4px 0 var(--ink);transform:rotate(-2deg)}
+h1{font-family:var(--head);font-size:clamp(58px,9.5vw,138px);line-height:.88;letter-spacing:-.02em;margin:24px 0 18px;text-transform:uppercase}
+h1 .hl{display:inline-block;background:var(--pink);color:#fff;padding:0 .12em;border:var(--b);border-radius:14px;box-shadow:var(--sh);transform:rotate(-1.5deg)}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
+.st{display:inline-block;font-weight:700;font-size:15px;padding:7px 14px;border:var(--b);border-radius:10px;box-shadow:3px 3px 0 var(--ink)}
+.st:nth-child(1){background:var(--sun);transform:rotate(1.5deg)}.st:nth-child(2){background:var(--blue);color:#fff;transform:rotate(-1deg)}
+.st:nth-child(3){background:var(--lilac);transform:rotate(2deg)}.st:nth-child(4){background:var(--orange);transform:rotate(-2deg)}
+.hero p{max-width:540px;font-size:19px}
+.hero .ctas{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.polaroid{position:relative;background:#fff;border:var(--b);padding:14px 14px 60px;box-shadow:var(--sh2);transform:rotate(3deg);transition:transform .35s cubic-bezier(.3,1.6,.5,1);max-width:400px;justify-self:center}
+.polaroid:hover{transform:rotate(-1deg) scale(1.02)}
+.polaroid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 0%;border:2px solid var(--ink)}
+.polaroid .hand{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-family:var(--head);font-size:22px}
+.tape{position:absolute;width:120px;height:34px;background:rgba(255,210,31,.85);border:2px solid var(--ink);top:-18px;left:50%;transform:translateX(-50%) rotate(-4deg)}
+.badge{position:absolute;right:-26px;top:38%;width:110px;height:110px;border-radius:50%;background:var(--lime);border:var(--b);display:grid;place-items:center;text-align:center;font-family:var(--head);font-size:13px;line-height:1.1;box-shadow:4px 4px 0 var(--ink);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* section heads */
+section{padding:70px 0}
+.sh{display:flex;align-items:end;gap:18px;margin-bottom:34px;flex-wrap:wrap}
+.sh .num{font-family:var(--head);font-size:22px;background:var(--ink);color:var(--cream);width:54px;height:54px;border-radius:12px;display:grid;place-items:center;transform:rotate(-4deg)}
+.sh h2{font-family:var(--head);font-size:clamp(36px,5.4vw,70px);line-height:.95;text-transform:uppercase}
+.sh h2 mark{background:var(--sun);padding:0 .1em;border-radius:8px}
+
+/* cards */
+.card{background:#fff;border:var(--b);border-radius:20px;box-shadow:var(--sh);padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:var(--sh2)}
+.about{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+.about .card p{font-size:18px}
+.about .card p b{background:linear-gradient(transparent 60%,var(--lime) 60%)}
+.stat{display:flex;flex-direction:column;justify-content:space-between}
+.stat .n{font-family:var(--head);font-size:84px;line-height:.9}
+.stat.pink{background:var(--pink);color:#fff}.stat.blue{background:var(--blue);color:#fff}.stat.sun{background:var(--sun)}.stat.lilac{background:var(--lilac)}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:20px;grid-column:2/4}
+.lang span{display:inline-block;font-weight:700;padding:6px 12px;border:2px solid var(--ink);border-radius:999px;margin:4px 4px 0 0;background:var(--cream)}
+
+/* experience */
+.exp{display:grid;gap:22px}
+.job{display:grid;grid-template-columns:260px 1fr;gap:30px}
+.job .side .when{display:inline-block;font-family:var(--mono);font-weight:700;background:var(--ink);color:var(--cream);padding:4px 10px;border-radius:8px}
+.job .side h3{font-family:var(--head);font-size:30px;line-height:1.05;margin:14px 0 6px;text-transform:uppercase}
+.job .side .role{font-weight:700;display:inline-block;background:var(--lime);border:2px solid var(--ink);border-radius:8px;padding:2px 10px}
+.job ul{list-style:none;display:grid;gap:12px}
+.job li{padding-left:30px;position:relative}
+.job li::before{content:"★";position:absolute;left:0;top:-1px;font-size:18px;color:var(--pink);-webkit-text-stroke:1px var(--ink)}
+.job li b{font-weight:700}
+.job.alt{background:var(--cream)}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.proj .top{padding:26px;border-bottom:var(--b);position:relative;min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
+.proj.c1 .top{background:var(--sun)}.proj.c2 .top{background:var(--lime)}.proj.c3 .top{background:var(--blue);color:#fff}
+.proj .big{font-family:var(--head);font-size:64px;line-height:.8;position:absolute;right:18px;top:16px;opacity:.9;-webkit-text-stroke:2px var(--ink);color:transparent}
+.proj.c3 .big{-webkit-text-stroke-color:#fff}
+.proj .ico{width:62px;height:62px;border:var(--b);border-radius:16px;display:grid;place-items:center;background:#fff;font-size:28px;box-shadow:3px 3px 0 var(--ink);overflow:hidden}
+.proj .ico img{width:100%;height:100%}
+.proj h3{font-family:var(--head);font-size:34px;text-transform:uppercase;line-height:1;margin-top:16px}
+.proj .sub{font-weight:700}
+.proj .bd{padding:24px 26px;display:flex;flex-direction:column;flex:1}
+.proj .bd p{font-weight:500;margin-bottom:14px}
+.proj ul{list-style:none;display:grid;gap:9px;margin-bottom:22px}
+.proj li{padding-left:24px;position:relative;font-size:15.5px}
+.proj li::before{content:"✦";position:absolute;left:0;color:var(--orange)}
+.proj .btn{margin-top:auto;justify-content:center}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.skills h3{font-family:var(--head);font-size:24px;text-transform:uppercase;margin-bottom:14px}
+.chips span{display:inline-block;font-weight:700;font-size:14px;padding:6px 12px;border:2px solid var(--ink);border-radius:10px;margin:0 6px 8px 0;background:var(--cream);transition:transform .15s}
+.chips span:hover{transform:rotate(-3deg) scale(1.06);background:var(--sun)}
+.edu{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--lilac)}
+.edu b{font-family:var(--head);font-size:24px;text-transform:uppercase}
+
+/* contact */
+.contact{text-align:center;background:var(--ink);color:var(--cream);border-radius:28px;padding:70px 24px;margin:40px 0 30px;border:var(--b);box-shadow:10px 10px 0 var(--pink)}
+.contact h2{font-family:var(--head);font-size:clamp(44px,8vw,110px);line-height:.9;text-transform:uppercase}
+.contact h2 span{color:var(--sun)}
+.contact .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.contact .btn{color:var(--ink);box-shadow:6px 6px 0 var(--cream);border-color:var(--cream)}
+.contact .btn:hover{box-shadow:8px 8px 0 var(--cream)}
+.foot{display:flex;justify-content:space-between;padding:10px 0 40px;font-weight:700;flex-wrap:wrap;gap:10px}
+
+/* scroll-driven entrance */
+@supports (animation-timeline: view()){
+  .rv{animation:bounce linear both;animation-timeline:view();animation-range:entry 5% cover 25%}
+  @keyframes bounce{from{opacity:0;transform:translateY(50px) rotate(-2deg)}to{opacity:1;transform:none}}
+}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr}.polaroid{max-width:320px}
+  .about{grid-template-columns:1fr}.minis{grid-column:auto}
+  .job{grid-template-columns:1fr;gap:18px}
+  .projects,.skills{grid-template-columns:1fr}
+  .nav nav{display:none}
+}
+@media (max-width:480px){.badge{right:-10px;width:88px;height:88px;font-size:11px}.minis{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="nav w"><div class="in">
+  <a class="logo" href="#">PRUDHVI<span>RAJ</span></a>
+  <nav><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a></nav>
+  <a class="btn pink" href="#contact">Hire me ✌</a>
+</div></header>
+
+<main class="w">
+  <section class="hero">
+    <div>
+      <span class="hello">👋 Hi! Hyderabad, India · Open to work</span>
+      <h1>Prudhvi <span class="hl">Raj</span></h1>
+      <div class="roles"><span class="st">Audio, Video &amp; Image AI Expert</span><span class="st">Multimodal &amp; Multilingual QA</span><span class="st">AI Voice Trainer</span><span class="st">AI Builder who ships apps</span></div>
+      <p>I create and review the training data that teaches large AI models to <b>see, hear and speak</b>, and I build AI apps for desktop, Android and the web.</p>
+      <div class="ctas"><a class="btn sun" href="#projects">See my projects →</a><a class="btn" href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf">Résumé ↓</a></div>
+    </div>
+    <div class="polaroid"><span class="tape"></span><img src="avatar.png" alt="Digital avatar of Prudhvi Raj"><span class="hand">AI Tutor @ SpaceXSI</span><span class="badge">EX-AMAZON<br>AGI ★<br>6+ YRS</span></div>
+  </section>
+
+  <section id="about">
+    <div class="sh rv"><span class="num">01</span><h2>Quality at <mark>volume</mark></h2></div>
+    <div class="about">
+      <div class="card rv"><p>Image, audio and video AI expert with experience <b>creating and reviewing multimodal training data for large models</b>. I combine hands-on quality work with team management: training annotators, setting standards and coaching people to <b>production-level accuracy</b>.</p></div>
+      <div class="minis">
+        <div class="card stat pink rv"><div class="n">30+</div><b>annotators led at Amazon AGI</b></div>
+        <div class="card stat blue rv"><div class="n">6+</div><b>years in AI data &amp; QA</b></div>
+        <div class="card stat sun rv"><div class="n">4</div><b>Grok products: chatbot, Imagine, Voice, Analyzer</b></div>
+        <div class="card stat lilac lang rv"><b class="mono">I speak</b><div><span>Telugu</span><span>Hindi</span><span>English</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="sh rv"><span class="num">02</span><h2>Where I've <mark>worked</mark></h2></div>
+    <div class="exp">
+      <div class="card job rv"><div class="side"><span class="when">2024 → NOW</span><h3>SpaceXSI</h3><span class="role">AI Tutor</span></div>
+        <ul><li>Worked on <b>Grok chatbot, Grok Imagine, Grok Voice and Grok Analyzer</b> across video, audio and image projects that improved product quality.</li>
+          <li><b>QA auditor for all Telugu audio work on Grok Voice</b>: reviewed outputs against rubrics, flagged failures and wrote correction examples for training and evaluation.</li>
+          <li>Handled <b>Telugu localization largely independently</b>: English→Telugu UI copy, spoken phrasing and voice naturalness.</li>
+          <li>Mentored new joiners on annotation standards, Telugu audio QA and localization conventions.</li>
+          <li>Turned findings into <b>reusable guidelines for Telugu and related Indic work</b>.</li></ul></div>
+      <div class="card job alt rv"><div class="side"><span class="when">2020 → 2024</span><h3>Amazon Development Center — AGI</h3><span class="role">ML Data Associate</span></div>
+        <ul><li>Led a <b>team of 30 annotators</b> for <b>Project NILE</b> (the LLM behind Rufus) and <b>Alexa Audio</b>.</li>
+          <li>Owned delivery of audited <b>UK, US, CA</b> speech, intent and domain datasets against production quality bars.</li>
+          <li>Designed a <b>manual review workflow for tutor disputes</b>, cutting stalled send-backs.</li>
+          <li>Wrote guidelines, taxonomies and QA checklists that kept accuracy high as volume grew.</li>
+          <li>Turned model needs into labeling requirements with ML and product teams.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sh rv"><span class="num">03</span><h2>Stuff I <mark>shipped</mark></h2></div>
+    <div class="projects">
+      <article class="card proj c1 rv"><div class="top"><span class="big">01</span><div class="ico">✂️</div><div><h3>Clipper</h3><div class="sub">AI Shorts Maker for PC &amp; Mac</div></div></div>
+        <div class="bd"><p>Long videos in, Shorts, Reels and TikToks out, on your own computer. Free.</p>
+          <ul><li>Picks the best moments, or uses AI with your own key</li><li>Follows the speaker; split screen for two; tracks gameplay &amp; sports</li><li>Word-by-word captions: 11 styles, 7 fonts</li><li>Editor and export up to 4K</li><li>Private: videos never leave your PC</li></ul>
+          <a class="btn sun" href="https://github.com/prmoon1/clipper-downloads" target="_blank" rel="noopener">Download free ↗</a></div></article>
+      <article class="card proj c2 rv"><div class="top"><span class="big">02</span><div class="ico"><img src="clipmax-icon.svg" alt="ClipMax icon"></div><div><h3>ClipMax</h3><div class="sub">AI Shorts Maker for Android</div></div></div>
+        <div class="bd"><p>The same magic, made right on your phone.</p>
+          <ul><li>Finds the best moments, or pick your own</li><li>Follows faces; split screen for two people</li><li>Captions in many designs, even loudness, editor</li><li>AI picks with your Claude, ChatGPT, Gemini or Grok key</li><li>Never uploads videos; free or ad-free plan</li></ul>
+          <span class="btn lime" style="cursor:default">Coming soon to Google Play</span></div></article>
+      <article class="card proj c3 rv"><div class="top"><span class="big">03</span><div class="ico">🎮</div><div><h3>SpawnScore</h3><div class="sub">Game &amp; Movie Ratings</div></div></div>
+        <div class="bd"><p>Ad-free game and movie ratings, all in one place.</p>
+          <ul><li>IMDb, Rotten Tomatoes, Metacritic and more together</li><li>Games plus Telugu, Hindi, Tamil, Korean, Hollywood films</li><li>Trailers, top-rated, upcoming and gaming news</li><li>Your own ratings, reviews and lists</li></ul>
+          <a class="btn" style="background:var(--blue);color:#fff" href="https://spawnscore.in" target="_blank" rel="noopener">Visit spawnscore.in ↗</a></div></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sh rv"><span class="num">04</span><h2>My <mark>toolkit</mark></h2></div>
+    <div class="skills">
+      <div class="card rv"><h3>AI Data &amp; QA</h3><div class="chips"><span>Multimodal QA</span><span>Audio / Speech</span><span>Image &amp; Video</span><span>Rubric Evaluation</span><span>Guidelines</span><span>Taxonomies</span><span>Data Ops</span><span>SQL</span><span>Excel</span></div></div>
+      <div class="card rv"><h3>Engineering</h3><div class="chips"><span>Python</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Rust (Tauri)</span><span>Kotlin</span><span>Supabase</span><span>PostgreSQL</span><span>Tailwind</span><span>GitHub Actions</span></div></div>
+      <div class="card rv"><h3>AI &amp; Media</h3><div class="chips"><span>Multi-LLM APIs</span><span>Claude Code</span><span>Whisper</span><span>FFmpeg</span><span>OpenCV</span><span>Video Editing</span><span>Content Creation</span></div></div>
+    </div>
+    <div class="card edu rv"><b>🎓 Bachelor of Computer Applications</b><span class="mono">BRAOU · 2021 — 2024</span></div>
+  </section>
+
+  <section class="contact rv" id="contact">
+    <span class="mono">05 — say hi</span>
+    <h2>Let's build<br><span>something great!</span></h2>
+    <div class="ctas"><a class="btn sun" href="mailto:prudhvi65747@gmail.com">✉ prudhvi65747@gmail.com</a><a class="btn lime" href="https://github.com/prmoon1" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf">Résumé ↓</a></div>
+  </section>
+  <footer class="foot"><span>© <span id="yr"></span> Prudhvi Raj</span><span>Made in Hyderabad ✦</span></footer>
+</main>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<a href="../index.html" id="styleSwitch" aria-label="Change portfolio style" style="position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(18,18,20,.82);color:#fff;font:600 13px/1 system-ui,-apple-system,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px -8px rgba(0,0,0,.5);transition:transform .2s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Change style</a>
+<script>(function(){var s=document.getElementById('styleSwitch');if(window.top!==window){s.remove();return}s.onmouseenter=function(){s.style.transform='translateY(-2px)'};s.onmouseleave=function(){s.style.transform=''}})();</script>
+</body>
+</html>

@@ -198,6 +198,17 @@ h2 em{font-style:normal;color:var(--dim)}
 .v-badges{position:absolute;bottom:20px;left:20px;right:20px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .v-badges span{font-family:var(--mono);font-size:11px;color:var(--muted);padding:5px 10px;border-radius:999px;border:1px solid var(--line2);background:rgba(10,10,11,.7)}
 
+/* clipmax visual */
+.v-clipmax{width:100%;height:100%;flex-direction:column;display:flex;align-items:center;justify-content:center;gap:14px;
+  background:radial-gradient(circle at 50% 42%,rgba(255,210,31,.22),transparent 58%),#0e0e10}
+.cm-logo{width:132px;height:132px;border-radius:30px;position:relative;z-index:1;box-shadow:0 24px 60px -18px rgba(255,210,31,.55),0 0 0 1px rgba(255,255,255,.08);animation:bob 5s ease-in-out infinite}
+.cm-ring{position:absolute;top:50%;left:50%;width:230px;height:230px;margin:-115px 0 0 -115px;border-radius:50%;border:1.5px dashed rgba(255,210,31,.35);animation:spin 18s linear infinite}
+.cm-name{font-family:var(--display);font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:30px}
+.v-clipmax{padding:72px 20px 44px}
+.cm-icon{position:relative;display:grid;place-items:center}
+.v-clipmax .v-badges{position:static;margin-top:10px}
+.cm-status{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(10,10,11,.6)}
+
 /* spawnscore visual */
 .v-spawn{width:100%;height:100%;background:radial-gradient(circle at 60% 30%,rgba(255,159,28,.18),transparent 60%),#0e0e10;padding:34px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .search{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--dim);font-size:14px}
@@ -414,46 +425,70 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
             <div class="arrow">→</div>
             <div class="phone"><div class="face"></div><div class="cap">This is the <b>moment</b></div></div>
           </div>
-          <div class="v-badges"><span>faster-whisper</span><span>OpenCV</span><span>FFmpeg</span><span>Any LLM API</span></div>
+          <div class="v-badges"><span>Auto moments</span><span>Face tracking</span><span>Captions</span><span>Up to 4K</span></div>
         </div>
         <div class="info">
-          <div class="num">PROJECT 01 · Windows · Mac · Android (ClipMax)</div>
+          <div class="num">PROJECT 01 · Windows · Mac</div>
           <h3>Clipper</h3>
-          <div class="sub">AI Shorts Maker · ClipMax on Android</div>
-          <p class="desc">Turns long videos into vertical Shorts, Reels and TikToks on your own PC or Mac — finds the best moments, reframes to 9:16 around faces, and burns in styled captions.</p>
+          <div class="sub">AI Shorts Maker for PC &amp; Mac</div>
+          <p class="desc">Turns long videos into vertical Shorts, Reels and TikToks on your own computer. Free, with public releases.</p>
           <ul class="feat">
-            <li>Python engine: word-timed captions, face-tracked auto-reframe, AI-ranked highlights with an API key from any major AI provider</li>
-            <li>Tauri 2 + React desktop app with short editor &amp; 8 caption styles</li>
-            <li>GPU (CUDA) &amp; CPU installers shipped via GitHub Actions</li>
-            <li><strong style="color:var(--text);font-weight:500">ClipMax for Android</strong> (in Google Play closed testing): fully on-device whisper.cpp captions in 21 languages, ML Kit face tracking, Media3 rendering, AdMob &amp; a Play Billing ad-free plan</li>
+            <li>Picks the best moments itself, or with AI using your own API key</li>
+            <li>Reframes to 9:16, 4:5, 1:1 or 16:9: follows the speaker, splits the screen for two people, tracks the action in gameplay and sports</li>
+            <li>Word-by-word captions in 11 styles and 7 fonts, with evened-out sound</li>
+            <li>Short editor to trim, change the layout and fix caption words; export up to 4K</li>
+            <li>Private by design: your videos never leave your computer</li>
           </ul>
           <div class="foot">
-            <div class="pills"><span class="pill">Python</span><span class="pill">Rust</span><span class="pill">Tauri 2</span><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Kotlin</span><span class="pill">whisper.cpp</span><span class="pill">ML Kit</span></div>
             <a class="linkout" href="https://github.com/prmoon1/clipper-downloads" target="_blank" rel="noopener">Download Clipper ↗</a>
           </div>
         </div>
       </article>
 
       <article class="proj rev reveal">
+        <div class="visual v-clipmax">
+          <div class="cm-icon"><div class="cm-ring" aria-hidden="true"></div><img class="cm-logo" src="clipmax-icon.svg" alt="ClipMax app icon" width="132" height="132"></div>
+          <div class="cm-name">ClipMax</div>
+          <div class="cm-status"><span class="dot"></span>Google Play · closed testing</div>
+          <div class="v-badges"><span>On your phone</span><span>Face follow</span><span>Captions</span><span>Bring your own AI</span></div>
+        </div>
+        <div class="info">
+          <div class="num">PROJECT 02 · Android</div>
+          <h3>ClipMax</h3>
+          <div class="sub">AI Shorts Maker for Android</div>
+          <p class="desc">Turns long videos into Shorts, Reels and TikToks, made right on your phone.</p>
+          <ul class="feat">
+            <li>Finds the best moments for you, or lets you pick your own</li>
+            <li>Follows the speaker's face, with split screen for two people</li>
+            <li>Word-by-word captions in many designs, even loudness, and an editor to trim clips and fix words</li>
+            <li>Optional AI moment picking with your own Claude, ChatGPT, Gemini or Grok API key</li>
+            <li>Videos are never uploaded. Free with ads, or ad-free with a monthly plan</li>
+          </ul>
+          <div class="foot">
+            <span class="linkout" style="cursor:default">Coming soon to Google Play</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj reveal">
         <div class="visual v-spawn">
           <div class="search">⌕ <span class="q">open world rpg</span></div>
           <div class="game"><div class="cover" style="background:linear-gradient(135deg,#7c3aed,#db2777)"></div><div class="meta"><b>Critic &amp; community ratings</b><small>RPG · Action · 2025</small></div><div class="score" style="background:#22c55e">94</div></div>
-          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#0ea5e9,#22d3ee)"></div><div class="meta"><b>Trailers from IGDB</b><small>Adventure · 2024</small></div><div class="score" style="background:var(--accent)">87</div></div>
+          <div class="game"><div class="cover" style="background:linear-gradient(135deg,#0ea5e9,#22d3ee)"></div><div class="meta"><b>Watch trailers</b><small>Adventure · 2024</small></div><div class="score" style="background:var(--accent)">87</div></div>
           <div class="game"><div class="cover" style="background:linear-gradient(135deg,#f97316,#facc15)"></div><div class="meta"><b>Your play lists &amp; reviews</b><small>Strategy · 2023</small></div><div class="score" style="background:var(--accent2)">79</div></div>
         </div>
         <div class="info">
-          <div class="num">PROJECT 02 · Web app</div>
+          <div class="num">PROJECT 03 · Web app</div>
           <h3>SpawnScore</h3>
           <div class="sub">Video Game Ratings Platform</div>
-          <p class="desc">An IMDb-style game database — browse and search games, read critic and community ratings, watch trailers, find where to buy, and keep personal ratings, reviews and play lists.</p>
+          <p class="desc">An IMDb-style game database for players.</p>
           <ul class="feat">
-            <li>RAWG + IGDB data with a Postgres full-text search fallback</li>
-            <li>Supabase Auth, Row Level Security, triggers &amp; community ranking view</li>
-            <li>Zod validation, HTML sanitizing and Upstash Redis rate limiting</li>
-            <li>Demo mode that runs with zero API keys</li>
+            <li>Browse and search games with critic and community ratings</li>
+            <li>Watch trailers and find where to buy each game</li>
+            <li>Keep your own ratings, reviews and play lists, plus community rankings</li>
+            <li>Sign in with email or Google, with your own profile and avatar</li>
           </ul>
           <div class="foot">
-            <div class="pills"><span class="pill">Next.js 16</span><span class="pill">React 19</span><span class="pill">Tailwind v4</span><span class="pill">Supabase</span><span class="pill">Vercel</span></div>
             <a class="linkout" href="https://spawnscore.in" target="_blank" rel="noopener">Visit spawnscore.in ↗</a>
           </div>
         </div>

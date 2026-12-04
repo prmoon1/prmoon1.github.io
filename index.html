@@ -97,7 +97,7 @@ footer a:hover{color:var(--text)}
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 // scale each live miniature to its card
-function fit(){document.querySelectorAll('.shot').forEach(s=>{const f=s.querySelector('iframe');f.style.transform='scale('+(s.clientWidth/1440)+')'})}
+function fit(){document.querySelectorAll('.shot iframe').forEach(f=>{f.style.transform='scale('+(f.parentNode.clientWidth/1440)+')'})}
 addEventListener('resize',fit);fit();
 // load previews one after another so the page stays responsive
 const frames=[...document.querySelectorAll('.shot iframe')];

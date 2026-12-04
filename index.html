@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prudhvi Raj — Audio / Video / Image AI Expert</title>
+<title>Prudhvi Raj — Audio / Video / Image AI Expert &amp; AI Builder</title>
 <meta name="description" content="Prudhvi Raj — multimodal AI data expert and builder. Audio, video and image QA for large models, Telugu localization, and shipped apps like Clipper and SpawnScore.">
 <meta property="og:title" content="Prudhvi Raj — Audio / Video / Image AI Expert">
 <meta property="og:description" content="Multimodal AI data expert & builder. Ex-Amazon AGI, AI Tutor at SpaceXAI.">
@@ -269,7 +269,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
       <div class="status reveal"><span class="dot"></span>Hyderabad, India · Open to opportunities</div>
       <h1 class="reveal">Prudhvi<br><span class="grad">Raj.</span></h1>
       <div class="role reveal">I'm <span class="typed" id="typed">an Audio / Video / Image AI Expert</span><span class="caret"></span></div>
-      <p class="lede reveal">I create and review the multimodal training data that teaches large models to see, hear and speak — and I build AI-powered apps on the side. 6+ years across Amazon AGI and SpaceXAI.</p>
+      <p class="lede reveal">I create and review the multimodal training data that teaches large models to see, hear and speak — and as an AI builder, I ship AI-powered apps for desktop and Android. 6+ years across Amazon AGI and SpaceXAI.</p>
       <div class="btns reveal">
         <a href="#projects" class="btn primary">View my work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -395,21 +395,21 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
             <div class="arrow">→</div>
             <div class="phone"><div class="face"></div><div class="cap">This is the <b>moment</b></div></div>
           </div>
-          <div class="v-badges"><span>faster-whisper</span><span>OpenCV</span><span>FFmpeg</span><span>Claude API</span></div>
+          <div class="v-badges"><span>faster-whisper</span><span>OpenCV</span><span>FFmpeg</span><span>Any LLM API</span></div>
         </div>
         <div class="info">
-          <div class="num">PROJECT 01 · Windows · Mac · Android</div>
+          <div class="num">PROJECT 01 · Windows · Mac · Android (ClipMax)</div>
           <h3>Clipper</h3>
-          <div class="sub">AI Shorts Maker</div>
+          <div class="sub">AI Shorts Maker · ClipMax on Android</div>
           <p class="desc">Turns long videos into vertical Shorts, Reels and TikToks on your own PC or Mac — finds the best moments, reframes to 9:16 around faces, and burns in styled captions.</p>
           <ul class="feat">
-            <li>Python engine: word-timed captions, face-tracked auto-reframe, Claude-ranked highlights</li>
+            <li>Python engine: word-timed captions, face-tracked auto-reframe, AI-ranked highlights with an API key from any major AI provider</li>
             <li>Tauri 2 + React desktop app with short editor &amp; 8 caption styles</li>
             <li>GPU (CUDA) &amp; CPU installers shipped via GitHub Actions</li>
-            <li>Android app with on-device Media3 processing, AdMob &amp; Play Billing</li>
+            <li><strong style="color:var(--text);font-weight:500">ClipMax for Android</strong> (in Google Play closed testing): fully on-device whisper.cpp captions in 21 languages, ML Kit face tracking, Media3 rendering, AdMob &amp; a Play Billing ad-free plan</li>
           </ul>
           <div class="foot">
-            <div class="pills"><span class="pill">Python</span><span class="pill">Rust</span><span class="pill">Tauri 2</span><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Kotlin</span></div>
+            <div class="pills"><span class="pill">Python</span><span class="pill">Rust</span><span class="pill">Tauri 2</span><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Kotlin</span><span class="pill">whisper.cpp</span><span class="pill">ML Kit</span></div>
             <a class="linkout" href="https://github.com/prmoon1/clipper-downloads" target="_blank" rel="noopener">Download Clipper ↗</a>
           </div>
         </div>
@@ -463,7 +463,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
       <div class="skill-card reveal">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div>
         <h3>AI &amp; Media</h3>
-        <div class="pills"><span class="pill">Claude API</span><span class="pill">Claude Code</span><span class="pill">Whisper (STT)</span><span class="pill">FFmpeg</span><span class="pill">OpenCV</span><span class="pill">Video Editing</span><span class="pill">Content Creation</span></div>
+        <div class="pills"><span class="pill">Multi-LLM APIs</span><span class="pill">Claude Code</span><span class="pill">Whisper (STT)</span><span class="pill">FFmpeg</span><span class="pill">OpenCV</span><span class="pill">Video Editing</span><span class="pill">Content Creation</span></div>
       </div>
     </div>
   </div>
@@ -498,7 +498,7 @@ const glow=document.getElementById('glow');
 addEventListener('pointermove',e=>{glow.style.setProperty('--mx',e.clientX+'px');glow.style.setProperty('--my',e.clientY+'px')});
 
 // typed roles
-const roles=['an Audio / Video / Image AI Expert','a Multimodal QA Lead','a Multilingual Expert in Training Models','a builder who ships apps'];
+const roles=['an Audio / Video / Image AI Expert','a Multimodal QA Lead','a Multilingual Expert in Training Models','an AI Builder who ships'];
 const el=document.getElementById('typed');let ri=0,ci=roles[0].length,del=true;
 function tick(){const w=roles[ri];
   if(del){ci--; if(ci<=0){del=false;ri=(ri+1)%roles.length}}

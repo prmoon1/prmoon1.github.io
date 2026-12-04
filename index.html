@@ -268,7 +268,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
     <div>
       <div class="status reveal"><span class="dot"></span>Hyderabad, India · Open to opportunities</div>
       <h1 class="reveal">Prudhvi<br><span class="grad">Raj.</span></h1>
-      <div class="role reveal">I'm <span class="typed" id="typed">an Audio / Video / Image AI Expert</span><span class="caret"></span></div>
+      <div class="role reveal">I'm <span class="typed" id="typed">an Audio, Video &amp; Image AI Expert</span><span class="caret"></span></div>
       <p class="lede reveal">I create and review the multimodal training data that teaches large models to see, hear and speak — and as an AI builder, I ship AI-powered apps for desktop and Android. 6+ years across Amazon AGI and SpaceXAI.</p>
       <div class="btns reveal">
         <a href="#projects" class="btn primary">View my work
@@ -498,7 +498,7 @@ const glow=document.getElementById('glow');
 addEventListener('pointermove',e=>{glow.style.setProperty('--mx',e.clientX+'px');glow.style.setProperty('--my',e.clientY+'px')});
 
 // typed roles
-const roles=['an Audio / Video / Image AI Expert','a Multimodal QA Lead','a Multilingual Expert in Training Models','an AI Builder who ships'];
+const roles=['an Audio, Video & Image AI Expert','a Multimodal QA Lead','a Multilingual AI Trainer','an AI Builder who ships real apps'];
 const el=document.getElementById('typed');let ri=0,ci=roles[0].length,del=true;
 function tick(){const w=roles[ri];
   if(del){ci--; if(ci<=0){del=false;ri=(ri+1)%roles.length}}

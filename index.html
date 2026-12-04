@@ -75,16 +75,32 @@ h1 .grad{background:linear-gradient(100deg,var(--accent) 10%,var(--accent2) 90%)
 
 .portrait{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line2);
   background:linear-gradient(160deg,#1b1b1f,#0e0e10)}
-.portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;z-index:1;
+  opacity:0;transition:opacity 1.2s ease;filter:contrast(1.06) saturate(.85) brightness(.92);
+  -webkit-mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%);
+  mask-image:radial-gradient(ellipse 66% 62% at 50% 36%,#000 38%,rgba(0,0,0,.5) 62%,transparent 86%)}
+.portrait .aura{position:absolute;inset:-18%;z-index:0;background:url(photo.jpg) 50% 25%/cover;filter:blur(40px) saturate(1.4) brightness(.4);
+  opacity:0;transform:scale(1.08);transition:opacity 1.2s ease;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.16) translateY(-2%)}}
+.portrait .fx{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.2s ease;
+  background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),
+    radial-gradient(circle at 30% 12%,rgba(255,210,31,.28),transparent 55%),
+    linear-gradient(200deg,rgba(255,159,28,.10),transparent 45%);
+  mix-blend-mode:screen}
+.portrait.has-photo img,.portrait.has-photo .aura,.portrait.has-photo .fx{opacity:1}
+.portrait.has-photo .mono{opacity:0}
+.portrait .mono{transition:opacity .8s ease}
+.portrait .tag{z-index:3}
 .portrait .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:120px;letter-spacing:-.05em;
   background:radial-gradient(circle at 30% 20%,rgba(255,210,31,.25),transparent 60%);color:var(--accent)}
-.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,10,11,.85))}
+.portrait::after{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse 90% 80% at 50% 35%,transparent 55%,rgba(10,10,11,.75)),linear-gradient(180deg,transparent 55%,rgba(10,10,11,.92))}
 .portrait .tag{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:flex;justify-content:space-between;align-items:center;
   font-family:var(--mono);font-size:12px;color:var(--muted)}
 .portrait .tag b{color:var(--text);font-weight:500}
 .float-chip{position:absolute;z-index:3;padding:10px 14px;border-radius:14px;background:rgba(20,20,22,.85);border:1px solid var(--line2);
   backdrop-filter:blur(10px);font-size:13px;display:flex;gap:8px;align-items:center;animation:bob 5s ease-in-out infinite}
-.float-chip.a{top:22px;left:-26px}
+.float-chip.a{bottom:72px;left:-26px}
 .float-chip.b{top:46%;right:-30px;animation-delay:-2.5s}
 .float-chip i{font-style:normal;font-size:16px}
 @keyframes bob{50%{transform:translateY(-10px)}}
@@ -227,7 +243,7 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
 @media (max-width:960px){
   .hero-grid{grid-template-columns:1fr}
   .portrait-wrap{max-width:340px}
-  .float-chip.a{left:-8px}.float-chip.b{right:-8px}
+  .float-chip.a{left:-8px;top:auto}.float-chip.b{right:-8px}
   .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
   .job{grid-template-columns:1fr;gap:20px;padding:30px}
   .proj,.proj.rev{grid-template-columns:1fr}
@@ -279,9 +295,10 @@ h2,.info h3,.job .co{overflow-wrap:break-word}
     </div>
     <div class="portrait-wrap reveal">
       <div class="portrait">
-        <!-- Drop your photo next to this file as photo.jpg -->
-        <img src="photo.jpg" alt="Portrait of Prudhvi Raj" onerror="this.remove()">
         <div class="mono" aria-hidden="true">PR</div>
+        <div class="aura" aria-hidden="true"></div>
+        <img src="photo.jpg" alt="Portrait of Prudhvi Raj" onload="this.parentNode.classList.add('has-photo')" onerror="this.remove()">
+        <div class="fx" aria-hidden="true"></div>
         <div class="tag"><b>Prudhvi Raj</b><span>AI Tutor @ SpaceXAI</span></div>
       </div>
       <div class="float-chip a"><i>🎧</i>Grok Voice QA lead</div>

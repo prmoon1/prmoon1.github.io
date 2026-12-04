@@ -498,7 +498,7 @@ const glow=document.getElementById('glow');
 addEventListener('pointermove',e=>{glow.style.setProperty('--mx',e.clientX+'px');glow.style.setProperty('--my',e.clientY+'px')});
 
 // typed roles
-const roles=['an Audio, Video & Image AI Expert','a Multimodal QA Lead','a Multilingual AI Trainer','an AI Builder who ships real apps'];
+const roles=['an Audio, Video & Image AI Expert','a Multimodal and Multilingual QA Expert','an AI Voice Trainer','an AI Builder who ships apps'];
 const el=document.getElementById('typed');let ri=0,ci=roles[0].length,del=true;
 function tick(){const w=roles[ri];
   if(del){ci--; if(ci<=0){del=false;ri=(ri+1)%roles.length}}

@@ -114,6 +114,8 @@ if(matchMedia('(max-width:820px), (pointer:coarse)').matches){
   frames.forEach(f=>{const im=new Image();im.className='thumb';im.alt='';im.loading='lazy';im.decoding='async';
     im.src='thumbs/'+f.dataset.src.split('/')[0]+'.jpg';f.replaceWith(im)});
 }else{
+  // show the still thumbnail at once; the live page loads behind it and fades in when ready
+  frames.forEach(f=>{const im=new Image();im.className='thumb';im.alt='';im.decoding='async';im.src='thumbs/'+f.dataset.src.split('/')[0]+'.jpg';f.before(im)});
   (function next(i){if(i>=frames.length)return;const f=frames[i];f.onload=()=>{f.classList.add('ready');setTimeout(()=>next(i+1),150)};f.src=f.dataset.src})(0);
 }
 // remember the visitor's last choice

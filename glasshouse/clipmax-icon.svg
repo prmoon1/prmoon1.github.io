@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="1024" height="1024">
+  <!-- ClipMax app icon (W2 Tilted). Grid: wires at x 38/50/70/82, bottom loops concentric at (60,78) r10/r22, top loop (54,36) r16. -->
+  <rect x="0.5" y="0.5" width="119" height="119" rx="26.5" fill="#ffffff" stroke="#e3e5e8"/>
+  <g transform="translate(60 60) scale(0.92) translate(-60 -60)">
+    <g transform="rotate(35 60 60)" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M50 42 V78 A10 10 0 0 0 70 78 V36 A16 16 0 0 0 38 36 V78 A22 22 0 0 0 82 78 V46"/>
+    </g>
+  </g>
+</svg>

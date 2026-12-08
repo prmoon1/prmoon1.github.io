@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-wall="ribbons">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%23ffd21f%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27%3EPR%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prudhvi Raj — AI Expert & Builder</title>
+<meta name="description" content="Prudhvi Raj — Audio, video and image AI expert, multilingual QA lead and AI builder. Ex-Amazon AGI, AI Tutor at SpaceXSI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{var d=document.documentElement,t=localStorage.getItem('pr-glass-theme'),w=localStorage.getItem('pr-lg-wall');if(t)d.dataset.theme=t;if(w==='grid'||w==='type'||w==='ribbons')d.dataset.wall=w}catch(e){}</script>
+<style>
+:root{--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,sans-serif;--blue:#0a84ff;--green:#30d158;--r:34px;--la:135deg}
+[data-theme=dark]{--base:#141833;--text:#fff;--mute:rgba(255,255,255,.72);--tint:rgba(20,24,52,.12);--ctint:rgba(255,255,255,.06);--shadow:rgba(0,0,0,.4);--rimA:.7;--rimB:.12;--blob:.9;--accent:#64d2ff}
+[data-theme=light]{--base:#eef0f7;--text:#0b0d1a;--mute:rgba(11,13,26,.6);--tint:rgba(255,255,255,.07);--ctint:rgba(255,255,255,.12);--shadow:rgba(30,40,90,.2);--rimA:1;--rimB:.35;--blob:.7;--accent:#0a84ff}
+[data-wall=grid],[data-wall=type]{--w1:#5e5ce6;--w2:#0a84ff;--w3:#2fd5c5;--w4:#bf5af2;--w5:#ff6fae}
+[data-wall=ribbons]{--w1:#ff375f;--w2:#0a84ff;--w3:#ffd60a;--w4:#bf5af2;--w5:#ff9f0a}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--text);background:var(--base);line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;transition:background .6s,color .5s}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--blue);color:#fff}
+
+/* ---------- wallpaper ---------- */
+.wall{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--base);transition:background .6s}
+.wall i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:var(--blob);will-change:transform;transition:opacity .6s}
+.wall i:nth-child(1){background:radial-gradient(circle,var(--w1) 0,transparent 62%);top:-28vmax;left:-22vmax;animation:m1 28s ease-in-out infinite alternate}
+.wall i:nth-child(2){background:radial-gradient(circle,var(--w2) 0,transparent 62%);top:-10vmax;right:-30vmax;animation:m2 34s ease-in-out infinite alternate}
+.wall i:nth-child(3){background:radial-gradient(circle,var(--w3) 0,transparent 60%);bottom:-34vmax;left:6vmax;animation:m3 30s ease-in-out infinite alternate}
+.wall i:nth-child(4){background:radial-gradient(circle,var(--w4) 0,transparent 60%);bottom:-24vmax;right:-18vmax;animation:m1 38s ease-in-out infinite alternate-reverse}
+.wall i:nth-child(5){width:44vmax;height:44vmax;background:radial-gradient(circle,var(--w5) 0,transparent 60%);top:30vh;left:32vw;animation:m2 26s ease-in-out infinite alternate-reverse}
+@keyframes m1{to{transform:translate(16vmax,12vmax) scale(1.12)}}@keyframes m2{to{transform:translate(-14vmax,10vmax) scale(.9)}}@keyframes m3{to{transform:translate(12vmax,-12vmax) scale(1.08)}}
+.wall i{animation:none!important;will-change:auto!important}
+/* crisp wallpapers: sharp detail is what makes clear glass read as glass */
+.wp{display:none;position:absolute;inset:0}
+[data-wall=ribbons] .wall>i{display:none}
+[data-wall=grid] .wp-grid,[data-wall=type] .wp-type,[data-wall=ribbons] .wp-ribbons{display:block}
+.wp-grid{--ln:rgba(20,24,60,.13);background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:44px 44px;background-position:center}
+[data-theme=dark] .wp-grid{--ln:rgba(255,255,255,.12)}
+.wp-type{display:none;overflow:hidden}
+[data-wall=type] .wp-type{display:flex;flex-direction:column;justify-content:center;gap:1vh;transform:rotate(-8deg) scale(1.25)}
+.wp-type span{font:900 clamp(90px,17vw,300px)/.82 var(--sans);letter-spacing:-.05em;white-space:nowrap;text-transform:uppercase}
+.wp-type span:nth-child(odd){background:linear-gradient(90deg,var(--w1),var(--w2) 35%,var(--w3) 65%,var(--w5));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.42}
+.wp-type span:nth-child(even){color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--w4) 40%,transparent);margin-left:-12vw}
+.wp-ribbons{width:100%;height:100%}
+.wall::after{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- Liquid Glass material ---------- */
+.lg{position:relative;isolation:isolate;border-radius:var(--r);background:var(--ctint);
+  -webkit-backdrop-filter:saturate(180%) brightness(1.05);backdrop-filter:saturate(180%) brightness(1.05);
+  box-shadow:0 12px 34px -12px var(--shadow),0 2px 6px -2px var(--shadow),
+    inset 1.5px 1.5px 1px -1px rgba(255,255,255,var(--rimA)),inset -1px -1px 1px -.5px rgba(255,255,255,calc(var(--rimA)*.55)),
+    inset 0 0 14px -8px rgba(255,255,255,var(--rimB))}
+.lg::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;
+  background:linear-gradient(var(--la),rgba(255,255,255,calc(var(--rimA)*.95)) 0%,rgba(255,255,255,.08) 26%,rgba(255,255,255,0) 50%,rgba(255,255,255,.06) 74%,rgba(255,255,255,calc(var(--rimA)*.6)) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.lg.card{background:var(--tint);-webkit-backdrop-filter:saturate(160%) brightness(1.05);backdrop-filter:saturate(160%) brightness(1.05);
+  box-shadow:0 24px 50px -24px var(--shadow)}
+.lg.card::after{display:none}
+.lg.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 22%)}
+.press{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.press:active{transform:scale(.94)}
+
+/* iOS 26 scroll-edge effect: content softens as it slides under the bars */
+.edge{position:fixed;left:0;right:0;z-index:35;pointer-events:none}
+.edge.t{top:0;height:92px;-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent);background:linear-gradient(color-mix(in srgb,var(--base) 70%,transparent),transparent)}
+.edge.b{bottom:0;height:120px;-webkit-mask-image:linear-gradient(transparent,#000 55%);mask-image:linear-gradient(transparent,#000 55%);background:linear-gradient(transparent,color-mix(in srgb,var(--base) 70%,transparent))}
+.w{max-width:1160px;margin:0 auto;padding:18px 20px 140px}
+.k{font-size:12.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+
+/* ---------- top bar + Dynamic Island ---------- */
+.top{position:sticky;top:12px;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:10px;height:48px;margin-bottom:26px}
+.brand{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;font-weight:700;font-size:15px}
+.brand img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.tr{position:relative;margin-left:auto;display:flex;gap:10px;align-items:center}
+.pillbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:999px;font-weight:600;font-size:15px}
+.pillbtn.tinted{background:rgba(10,132,255,.75);color:#fff;box-shadow:0 10px 30px -10px rgba(10,132,255,.75),inset 1.5px 1.5px 1px -1px rgba(255,255,255,.9),inset 0 0 14px -4px rgba(255,255,255,.4)}
+.icbtn{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.icbtn svg{width:22px;height:22px}
+
+.island{position:absolute;left:50%;top:2px;transform:translateX(-50%);z-index:45;width:250px;height:44px;border-radius:24px;background:#000;color:#fff;overflow:hidden;cursor:pointer;
+  box-shadow:0 12px 30px -10px rgba(0,0,0,.6);transition:width .55s cubic-bezier(.3,1.25,.45,1),height .55s cubic-bezier(.3,1.25,.45,1),border-radius .55s}
+.island .mini{position:absolute;inset:0;display:flex;align-items:center;gap:10px;padding:0 8px 0 6px;transition:opacity .25s}
+.island .mini img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.island .mini b{font-size:13.5px;font-weight:600;flex:1;white-space:nowrap}
+.island .mini .live{width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:8px;animation:live 2s infinite}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(48,209,88,.6)}70%,100%{box-shadow:0 0 0 7px rgba(48,209,88,0)}}
+.island .full{position:absolute;inset:0;padding:16px 18px;opacity:0;transition:opacity .2s;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between}
+.island .full .r1{display:flex;gap:12px;align-items:center}
+.island .full img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.island .full b{display:block;font-size:15px}.island .full small{color:rgba(255,255,255,.6);font-size:12.5px}
+.island .full .t{margin-left:auto;text-align:right;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.island .full .t small{display:block;font-size:11px;font-weight:600;margin-top:3px}
+.island .full .r2{display:flex;gap:8px}
+.island .full .r2 a{flex:1;text-align:center;padding:9px;border-radius:14px;background:rgba(255,255,255,.13);font-size:13px;font-weight:600;white-space:nowrap}
+.island .full .r2 a.go{background:var(--green);color:#000}
+.island.open{width:370px;height:142px;border-radius:34px}
+.island.open .mini{opacity:0}.island.open .full{opacity:1;pointer-events:auto;transition:opacity .3s .15s}
+
+/* appearance popover (iOS context-menu style) */
+.menu{position:absolute;right:0;top:58px;width:290px;padding:16px;border-radius:26px;transform-origin:top right;z-index:50;transition:transform .45s cubic-bezier(.3,1.35,.45,1),opacity .2s}
+.menu[data-open=false]{transform:scale(.4);opacity:0;pointer-events:none}
+.menu.lg{background:color-mix(in srgb,var(--base) 50%,transparent)!important;-webkit-backdrop-filter:blur(30px) saturate(180%)!important;backdrop-filter:blur(30px) saturate(180%)!important}
+.menu h4{font-size:12.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.07em;margin:2px 4px 10px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.modes button{padding:10px;border-radius:14px;font-weight:600;font-size:14px;background:var(--ctint);display:flex;align-items:center;justify-content:center;gap:7px}
+.modes button[aria-pressed=true]{background:var(--blue);color:#fff}
+.walls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.walls button{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--mute)}
+.walls button i{width:52px;height:52px;border-radius:16px;display:block;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);transition:box-shadow .2s,transform .3s}
+.walls button[aria-pressed=true]{color:var(--text)}
+.walls button[aria-pressed=true] i{box-shadow:0 0 0 2.5px var(--base),0 0 0 4.5px var(--blue)}
+.walls button:active i{transform:scale(.9)}
+.sw-grid{background:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px) 0 0/9px 9px,linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px) 0 0/9px 9px,radial-gradient(circle at 25% 25%,#5e5ce6,transparent 65%),radial-gradient(circle at 80% 70%,#2fd5c5,transparent 65%),#2a2a5a}
+.sw-type{display:grid!important;place-items:center;font:900 22px/1 var(--sans);color:#fff;background:linear-gradient(135deg,#5e5ce6,#0a84ff,#2fd5c5)}
+.sw-ribbons{background:linear-gradient(160deg,#eef 0 28%,#0a84ff 28% 40%,#eef 40% 55%,#ff375f 55% 68%,#eef 68% 80%,#ffd60a 80%)}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}
+.hcard{padding:36px;display:flex;flex-direction:column;justify-content:space-between;min-height:520px}
+.badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(48,209,88,.25)}
+h1{font-size:clamp(44px,6.2vw,84px);font-weight:800;letter-spacing:-.045em;line-height:.98;margin-top:26px}
+h1 span{color:var(--mute)}
+.roles{display:grid;overflow:hidden;margin-top:16px;font-size:clamp(17px,1.7vw,21px);font-weight:600}
+.roles b{grid-area:1/1;font-weight:600;opacity:0;transform:translateY(100%);animation:roll 12s infinite}
+.roles b em{font-style:normal;color:var(--accent)}
+.roles b:nth-child(2){animation-delay:3s}.roles b:nth-child(3){animation-delay:6s}.roles b:nth-child(4){animation-delay:9s}
+@keyframes roll{0%{opacity:0;transform:translateY(100%)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-100%)}}
+.lead{color:var(--mute);font-size:17px;max-width:560px;margin-top:14px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+
+/* lock screen with depth effect: portrait stands in front of the clock */
+.lock{overflow:hidden;min-height:520px;border-radius:44px;padding:0}
+.lock .date{position:absolute;top:34px;left:0;right:0;text-align:center;font-size:17px;font-weight:600;z-index:1;opacity:.9}
+.lock .time{position:absolute;top:56px;left:0;right:0;text-align:center;font-size:clamp(96px,10vw,138px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;z-index:1;color:var(--text);opacity:.92}
+.lock img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:82%;width:auto;z-index:2;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.lock .note{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:24px;background:var(--tint)}
+.lock .note .ap{width:38px;height:38px;border-radius:10px;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--green),#0a9d4a);box-shadow:inset 1px 1px 1px -.5px rgba(255,255,255,.8)}
+.lock .note{background:color-mix(in srgb,var(--base) 82%,transparent)!important}
+.lock .note b{display:block;font-size:14.5px}.lock .note small{color:var(--mute);font-size:13px;display:block;line-height:1.35}
+.lock .note time{margin-left:auto;align-self:flex-start;font-size:12px;color:var(--mute)}
+
+.widgets{display:grid;grid-template-columns:1fr 2fr 1fr;gap:16px;margin-top:16px}
+.wd{padding:20px 22px;border-radius:30px;min-height:160px;display:flex;flex-direction:column;justify-content:space-between}
+.wd .big{font-size:54px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.wd .big i{font-style:normal;color:#ff9f0a}
+.wd small{color:var(--mute);font-size:14px}
+.wv{display:flex;align-items:center;gap:3px;height:44px;margin:10px 0}
+.wv i{flex:1;height:100%;border-radius:3px;background:linear-gradient(180deg,var(--w3),var(--w1));transform-origin:center;animation:wv 1.3s ease-in-out infinite}
+@keyframes wv{0%,100%{transform:scaleY(.2)}50%{transform:scaleY(1)}}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.langs span em{font-style:normal;color:var(--mute);font-weight:500;margin-left:4px}
+
+/* ---------- sections ---------- */
+section{padding-top:96px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+h2{font-size:clamp(34px,4.6vw,58px);font-weight:800;letter-spacing:-.045em;line-height:1.02;margin-top:4px}
+.prof{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
+.prof .lg{padding:32px}
+.prof p{font-size:clamp(17px,1.8vw,21px);line-height:1.5;color:var(--mute)}
+.prof p strong{color:var(--text);font-weight:600}
+.prof h3{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-top:8px}
+.prof .ed{margin-bottom:22px}
+
+/* segmented control with a liquid droplet thumb */
+.seg{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;padding:5px;border-radius:999px}
+.seg button{position:relative;z-index:2;padding:11px 22px;border-radius:999px;font-weight:600;font-size:15px;color:var(--mute);transition:color .3s;white-space:nowrap}
+.seg button[aria-selected=true]{color:var(--text)}
+.thumb{position:absolute;z-index:1;top:5px;bottom:5px;left:5px;border-radius:999px;transition:transform .55s cubic-bezier(.3,1.35,.45,1),width .55s cubic-bezier(.3,1.35,.45,1);background:rgba(255,255,255,.14)}
+[data-theme=light] .thumb{background:rgba(255,255,255,.6)}
+.thumb.pop{animation:pop .55s cubic-bezier(.3,1.35,.45,1)}
+@keyframes pop{40%{scale:1.18 1.3}}
+.job{padding:34px;display:grid;grid-template-columns:270px 1fr;gap:30px}
+.job[hidden]{display:none}
+.job .logo{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:22px;margin-bottom:16px;box-shadow:0 10px 20px -10px rgba(0,0,0,.5),inset 1.5px 1.5px 1px -1px rgba(255,255,255,.9)}
+.job .when{font-size:14px;font-weight:600;color:var(--mute)}
+.job h3{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1.1;margin-top:6px}
+.job .role{color:var(--accent);font-weight:600;margin-top:4px}
+.job .chip{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.job .chip i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.job ul{list-style:none;display:grid;gap:10px}
+.job li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:18px;background:var(--ctint);color:var(--mute);font-size:15.5px}
+.job li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;margin-top:.55em;background:var(--accent)}
+.job li b{color:var(--text);font-weight:600}
+
+/* projects */
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.app{padding:26px;display:flex;flex-direction:column}
+.app .hd{display:flex;gap:16px;align-items:center}
+.app .ic{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:34px;color:#fff;position:relative;overflow:hidden;flex:none;
+  box-shadow:0 16px 28px -14px rgba(0,0,0,.6),inset 1.5px 1.5px 1px -1px rgba(255,255,255,.95),inset 0 -8px 14px rgba(0,0,0,.14)}
+.app .ic::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,0) 45%)}
+.app .ic img{width:100%;height:100%}
+.i-clip{background:linear-gradient(135deg,#ffd21f,#ff8a1f)}.i-spawn{background:linear-gradient(135deg,#7c5cff,#22d3ee)}
+.app .plat{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.app h3{font-size:27px;font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.app .sub{color:var(--mute);font-size:15px;margin-top:14px}
+.app ul{list-style:none;margin:14px 0 22px;display:grid;gap:8px}
+.app li{font-size:15px;padding-left:26px;position:relative}
+.app li::before{content:"";position:absolute;left:0;top:.25em;width:17px;height:17px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 8.3l2.4 2.3 5-5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.app .go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12)}
+.app .go small{color:var(--mute);font-size:13px}
+.app .get{padding:8px 20px;border-radius:999px;font-weight:700;font-size:14px}
+.app span.get{color:var(--mute);font-size:12.5px;padding:8px 14px}
+
+/* toolkit: Control Center tiles */
+.cc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cc .lg.card{padding:24px}
+.cc .tt{display:flex;align-items:center;gap:12px}
+.cc .tg{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none;box-shadow:inset 1.5px 1.5px 1px -1px rgba(255,255,255,.9),0 8px 18px -8px rgba(0,0,0,.5)}
+.cc .tg svg{width:24px;height:24px}
+.cc h3{font-size:19px;font-weight:700;letter-spacing:-.02em}
+.cc .tt small{color:var(--mute);font-size:13px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.chips .lg,.langs .lg{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 1px 1px 1px -.5px rgba(255,255,255,var(--rimA)),inset 0 0 0 1px rgba(255,255,255,calc(var(--rimA)*.18))}
+.chips span{padding:7px 12px;border-radius:999px;font-size:14px;font-weight:500}
+
+/* contact card */
+.contact{margin-top:96px;padding:44px 26px 40px;text-align:center}
+.contact .av{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 12%;margin:0 auto;display:block;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 20px 40px -14px rgba(0,0,0,.6)}
+.contact h2{font-size:clamp(34px,5vw,60px);margin-top:18px}
+.contact p{color:var(--mute);font-size:17px;margin-top:6px}
+.acts{display:flex;justify-content:center;gap:clamp(14px,3vw,30px);margin-top:30px;flex-wrap:wrap}
+.acts a{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--mute)}
+.acts a .lg{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;color:var(--text)}
+.acts a .lg svg{width:26px;height:26px}
+.acts a.pri .lg{background:rgba(10,132,255,.78);color:#fff}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--mute);font-size:14px;font-weight:500;padding:24px 6px 0}
+
+/* ---------- floating tab bar ---------- */
+.tabbar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:50;display:grid;grid-template-columns:repeat(5,1fr);padding:5px;border-radius:999px;width:min(470px,calc(100vw - 24px));background:var(--tint)}
+.tabbar a{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 7px;border-radius:999px;font-size:11px;font-weight:600;color:var(--mute);transition:color .3s}
+.tabbar a svg{width:24px;height:24px}
+.tabbar a.on{color:var(--accent)}
+
+@supports (animation-timeline: view()){
+  @keyframes up{from{transform:translateY(60px) scale(.96)}to{transform:none}}
+}
+@media (max-width:960px){
+  .hero,.prof,.apps,.cc{grid-template-columns:1fr}.hcard{min-height:0}.lock{min-height:500px}
+  .widgets{grid-template-columns:1fr 1fr}.widgets .wide{grid-column:1/-1;order:3}
+  .job{grid-template-columns:1fr;gap:16px;padding:26px}
+  .top .res{display:none}
+}
+@media (max-width:640px){
+  .brand{display:none}.island{left:0;transform:none;width:220px}.island.open{width:calc(100vw - 40px)}
+  .hcard{padding:24px}.lock{min-height:460px;border-radius:38px}
+  .wd{padding:16px;min-height:140px}.wd .big{font-size:42px}
+  .seg button{padding:10px 14px;font-size:14px}
+  .tabbar a span{font-size:10px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.roles b:first-child{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wall" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><div class="wp wp-grid"></div><div class="wp wp-type"><span>Prudhvi Raj</span><span>AI · Voice · QA</span><span>Builder</span><span>Prudhvi Raj</span></div>
+<svg class="wp wp-ribbons" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="rb1" x1="0" x2="1"><stop offset="0" stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w5)"/></linearGradient><linearGradient id="rb2" x1="0" x2="1"><stop offset="0" stop-color="var(--w2)"/><stop offset="1" stop-color="var(--w4)"/></linearGradient><linearGradient id="rb3" x1="0" x2="1"><stop offset="0" stop-color="var(--w3)"/><stop offset="1" stop-color="var(--w5)"/></linearGradient></defs><path d="M-100 250 C 200 120, 420 380, 700 230 S 1000 120, 1100 200 L1100 290 C 950 220, 760 430, 520 330 S 120 250,-100 350Z" fill="url(#rb2)"/><path d="M-100 600 C 160 470, 380 720, 640 590 S 980 440, 1100 520 L1100 640 C 940 560, 720 790, 460 700 S 100 620,-100 720Z" fill="url(#rb1)"/><path d="M-100 860 C 220 780, 480 960, 760 850 S 1040 790, 1100 820 L1100 1100 L-100 1100Z" fill="url(#rb3)"/></svg>
+</div>
+<div class="edge t" aria-hidden="true"></div><div class="edge b" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lgdefs"></defs></svg>
+
+<div class="w">
+  <header class="top">
+    <a class="brand lg press" href="#top" data-glass="clear"><img src="avatar.jpg" alt="">Prudhvi Raj</a>
+    <div class="island" id="island" role="button" tabindex="0" aria-expanded="false" aria-label="Status: open to opportunities. Show details">
+      <div class="mini"><img src="avatar.jpg" alt=""><b>Open to opportunities</b><span class="live"></span></div>
+      <div class="full">
+        <div class="r1"><img src="avatar.jpg" alt=""><div><b>Prudhvi Raj</b><small>AI Tutor @ SpaceXSI · Hyderabad</small></div><div class="t"><span class="ck">--:--</span><small>IST</small></div></div>
+        <div class="r2"><a class="go" href="#contact">Get in touch</a><a href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf">Résumé ↓</a><a href="#apps">Projects</a></div>
+      </div>
+    </div>
+    <div class="tr">
+      <a class="pillbtn lg press res" data-glass="clear" href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf">Résumé ↓</a>
+      <button class="icbtn lg press" data-glass="clear" id="appBtn" aria-label="Appearance" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A4.7 4.7 0 0 0 22 10.8C22 5.9 17.5 2 12 2Zm-5.5 10a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg></button>
+      <div class="menu lg card" data-frost id="menu" data-open="false" role="dialog" aria-label="Appearance">
+        <h4>Appearance</h4>
+        <div class="modes"><button data-mode="light" aria-pressed="false">☀︎ Light</button><button data-mode="dark" aria-pressed="false">☾ Dark</button></div>
+        <h4>Wallpaper</h4>
+        <div class="walls">
+          <button data-w="grid" aria-pressed="false"><i class="sw-grid"></i>Grid</button>
+          <button data-w="type" aria-pressed="false"><i class="sw-type">Aa</i>Type</button>
+          <button data-w="ribbons" aria-pressed="false"><i class="sw-ribbons"></i>Ribbons</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="lg card hcard rv">
+        <span class="badge lg" data-glass="clear"><i style="background:var(--accent);box-shadow:none"></i>AI Tutor @ SpaceXSI · Hyderabad, India</span>
+        <div>
+          <h1>Hi, I'm Prudhvi.<br><span>I teach AI to see, hear &amp; speak.</span></h1>
+          <div class="roles" aria-label="Roles"><b>I'm <em>an Audio, Video &amp; Image AI Expert</em></b><b>I'm <em>a Multimodal and Multilingual QA Expert</em></b><b>I'm <em>an AI Voice Trainer</em></b><b>I'm <em>an AI Builder who ships apps</em></b></div>
+          <p class="lead">6+ years creating and reviewing multimodal training data for large models at Amazon AGI and SpaceXSI, plus AI apps I build and ship myself.</p>
+          <div class="ctas"><a class="pillbtn tinted lg press" data-glass="clear" href="#apps">View projects →</a><a class="pillbtn lg press" data-glass="clear" href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf">Download résumé ↓</a></div>
+        </div>
+      </div>
+      <div class="lg card lock rv">
+        <div class="date" id="date">Hyderabad</div>
+        <div class="time ck">--:--</div>
+        <img src="avatar-cut.png" alt="Digital avatar of Prudhvi Raj">
+        <div class="note lg card"><span class="ap">PR</span><div><b>Prudhvi Raj</b><small>AI Tutor @ SpaceXSI · Ex-Amazon AGI</small></div><time>now</time></div>
+      </div>
+    </div>
+    <div class="widgets">
+      <div class="lg card wd rv"><span class="k">Experience</span><div><div class="big">6<i>+</i></div><small>years in AI data &amp; QA</small></div></div>
+      <div class="lg card wd wide rv"><span class="k">Voice &amp; languages</span><div class="wv" id="wave" aria-hidden="true"></div>
+        <div class="langs"><span class="lg" data-glass="clear">Telugu<em>native</em></span><span class="lg" data-glass="clear">Hindi<em>fluent</em></span><span class="lg" data-glass="clear">English<em>fluent</em></span></div></div>
+      <div class="lg card wd rv"><span class="k">Team led</span><div><div class="big">30<i>+</i></div><small>annotators at Amazon AGI</small></div></div>
+    </div>
+
+    <section id="about">
+      <div class="sh"><div><div class="k">Profile</div><h2>Quality at volume, with people.</h2></div></div>
+      <div class="prof">
+        <div class="lg card rv"><p>Image, audio and video AI expert with experience <strong>creating and reviewing multimodal training data for large models</strong>. I combine hands-on quality work with team management: training and mentoring annotators, setting standards and coaching people to <strong>production-level accuracy</strong>, while keeping quality consistent at volume.</p></div>
+        <div class="lg card rv"><div class="k">Education</div><h3>Bachelor of Computer Applications</h3><p class="ed" style="font-size:16px">BRAOU · 2021 — 2024</p>
+          <div class="k">Grok products</div><h3>Chatbot · Imagine · Voice · Analyzer</h3></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="sh"><div><div class="k">Experience</div><h2>Training frontier models.</h2></div>
+        <div class="seg lg" data-glass="clear" role="tablist" aria-label="Employer"><span class="thumb lg" data-glass="clear" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" aria-controls="j1" id="b1">SpaceXSI</button><button role="tab" aria-selected="false" aria-controls="j2" id="b2" tabindex="-1">Amazon AGI</button></div></div>
+      <article class="lg card job rv" id="j1" role="tabpanel" aria-labelledby="b1">
+        <div><div class="logo" style="background:#f2f2f7;color:#111">X</div><div class="when">2024 — Present</div><h3>SpaceXSI</h3><div class="role">AI Tutor</div><span class="chip lg" data-glass="clear"><i></i>Current</span></div>
+        <ul><li><span>Worked on <b>Grok chatbot, Imagine, Voice and Analyzer</b> across video, audio and image projects.</span></li>
+          <li><span><b>QA auditor for all Telugu audio on Grok Voice</b>: rubric reviews, failure flags and correction examples for training and evaluation.</span></li>
+          <li><span>Owned <b>Telugu localization</b>: UI copy, spoken phrasing and voice naturalness (backchannels, register, pacing).</span></li>
+          <li><span>Mentored new joiners to production quality faster.</span></li>
+          <li><span>Turned findings into <b>reusable guidelines for Telugu and Indic work</b> with product and research.</span></li></ul>
+      </article>
+      <article class="lg card job" id="j2" role="tabpanel" aria-labelledby="b2" hidden>
+        <div><div class="logo" style="background:linear-gradient(135deg,#ffb84d,#ff9900);color:#111">a</div><div class="when">2020 — 2024</div><h3>Amazon Development Center — AGI</h3><div class="role">ML Data Associate</div></div>
+        <ul><li><span>Led a <b>team of 30 annotators</b> for <b>Project NILE</b> (the LLM behind Rufus) and <b>Alexa Audio</b>.</span></li>
+          <li><span>Delivered audited <b>UK, US, CA</b> speech, intent and domain datasets to production quality bars.</span></li>
+          <li><span>Designed a <b>manual review workflow for tutor disputes</b> on auto-QA flags, cutting stalled send-backs.</span></li>
+          <li><span>Wrote guidelines, taxonomies and QA checklists that held accuracy as volume grew.</span></li>
+          <li><span>Turned model needs into labeling requirements with ML and product teams.</span></li></ul>
+      </article>
+    </section>
+
+    <section id="apps">
+      <div class="sh"><div><div class="k">Projects</div><h2>Built and shipped.</h2></div></div>
+      <div class="apps">
+        <article class="lg card app rv"><div class="hd"><div class="ic i-clip">✂</div><div><div class="plat">Windows · Mac</div><h3>Clipper</h3></div></div><div class="sub">AI Shorts Maker for PC &amp; Mac</div>
+          <ul><li>Long videos → Shorts, Reels and TikToks</li><li>Picks the best moments, or uses AI with your own key</li><li>Follows speakers; split screen for two; tracks gameplay</li><li>Word-by-word captions in 11 styles, 7 fonts</li><li>Editor and export up to 4K</li><li>Private: videos never leave your computer</li></ul>
+          <div class="go"><small>Free download</small><a class="get pillbtn tinted lg press" data-glass="clear" href="https://github.com/prmoon1/clipper-downloads" target="_blank" rel="noopener">GET</a></div></article>
+        <article class="lg card app rv"><div class="hd"><div class="ic"><img src="clipmax-icon.svg" alt="ClipMax icon"></div><div><div class="plat">Android</div><h3>ClipMax</h3></div></div><div class="sub">AI Shorts Maker for Android</div>
+          <ul><li>Shorts, Reels and TikToks made on your phone</li><li>Finds moments, or pick your own</li><li>Follows faces; split screen for two people</li><li>Captions in many designs, even loudness, editor</li><li>AI picks with your Claude, ChatGPT, Gemini or Grok key</li><li>Never uploads videos; free or ad-free plan</li></ul>
+          <div class="go"><small>Google Play</small><span class="get lg" data-glass="clear">Coming soon</span></div></article>
+        <article class="lg card app rv"><div class="hd"><div class="ic i-spawn">★</div><div><div class="plat">Web app</div><h3>SpawnScore</h3></div></div><div class="sub">Game &amp; Movie Ratings Platform</div>
+          <ul><li>Ad-free ratings, all in one place</li><li>IMDb, Rotten Tomatoes, Metacritic and more together</li><li>Games plus Telugu, Hindi, Tamil, Korean, Hollywood films</li><li>Trailers, top-rated, upcoming and gaming news</li><li>Your own ratings, reviews and lists</li></ul>
+          <div class="go"><small>spawnscore.in</small><a class="get pillbtn tinted lg press" data-glass="clear" href="https://spawnscore.in" target="_blank" rel="noopener">OPEN</a></div></article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="sh"><div><div class="k">Toolkit</div><h2>Data to production.</h2></div></div>
+      <div class="cc">
+        <div class="lg card rv"><div class="tt"><span class="tg" style="background:#ff375f"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="9" width="2.4" height="6" rx="1.2"/><rect x="7.2" y="5" width="2.4" height="14" rx="1.2"/><rect x="11.4" y="2" width="2.4" height="20" rx="1.2"/><rect x="15.6" y="6" width="2.4" height="12" rx="1.2"/><rect x="19.8" y="10" width="2.4" height="4" rx="1.2"/></svg></span><div><h3>AI Data &amp; QA</h3><small>8 skills</small></div></div>
+          <div class="chips"><span class="lg" data-glass="clear">Multimodal QA</span><span class="lg" data-glass="clear">Audio / Speech</span><span class="lg" data-glass="clear">Image &amp; Video</span><span class="lg" data-glass="clear">Rubric Evaluation</span><span class="lg" data-glass="clear">Guidelines &amp; Taxonomies</span><span class="lg" data-glass="clear">Data Operations</span><span class="lg" data-glass="clear">SQL</span><span class="lg" data-glass="clear">Excel</span></div></div>
+        <div class="lg card rv"><div class="tt"><span class="tg" style="background:#0a84ff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg></span><div><h3>Engineering</h3><small>9 skills</small></div></div>
+          <div class="chips"><span class="lg" data-glass="clear">Python</span><span class="lg" data-glass="clear">TypeScript</span><span class="lg" data-glass="clear">React</span><span class="lg" data-glass="clear">Next.js</span><span class="lg" data-glass="clear">Rust (Tauri)</span><span class="lg" data-glass="clear">Kotlin</span><span class="lg" data-glass="clear">Supabase / Postgres</span><span class="lg" data-glass="clear">Tailwind</span><span class="lg" data-glass="clear">GitHub Actions</span></div></div>
+        <div class="lg card rv"><div class="tt"><span class="tg" style="background:#bf5af2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 2l1.8 5.2L17 9l-5.2 1.8L10 16l-1.8-5.2L3 9l5.2-1.8Zm8 10 .9 2.6 2.6.9-2.6.9L18 19l-.9-2.6-2.6-.9 2.6-.9Z"/></svg></span><div><h3>AI &amp; Media</h3><small>7 skills</small></div></div>
+          <div class="chips"><span class="lg" data-glass="clear">Multi-LLM APIs</span><span class="lg" data-glass="clear">Claude Code</span><span class="lg" data-glass="clear">Whisper</span><span class="lg" data-glass="clear">FFmpeg</span><span class="lg" data-glass="clear">OpenCV</span><span class="lg" data-glass="clear">Video Editing</span><span class="lg" data-glass="clear">Content Creation</span></div></div>
+      </div>
+    </section>
+
+    <div class="lg card contact rv" id="contact">
+      <img class="av" src="avatar.jpg" alt="Prudhvi Raj">
+      <h2>Let's build something great.</h2>
+      <p>Prudhvi Raj · Hyderabad, India</p>
+      <!-- Email: placeholder link, filled in from the live site when this style is merged -->
+      <div class="acts">
+        <a class="pri press" href="mailto:prudhvi65747@gmail.com" data-email><span class="lg" data-glass="clear"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v.4l-10 6.2L2 6.4V6a2 2 0 0 1 2-2Zm-2 4.8 9.5 5.9a1 1 0 0 0 1 0L22 8.8V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg></span>Email</a>
+        <a class="press" href="https://www.linkedin.com/in/chinthalaprudhviraj96" target="_blank" rel="noopener"><span class="lg" data-glass="clear"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6v4.9h-4Z"/></svg></span>LinkedIn</a>
+        <a class="press" href="https://github.com/prmoon1" target="_blank" rel="noopener"><span class="lg" data-glass="clear"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></span>GitHub</a>
+        <a class="press" href="../resume.pdf" download="Prudhvi_Raj_Resume.pdf"><span class="lg" data-glass="clear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>Résumé</a>
+      </div>
+    </div>
+    <footer class="foot"><span>© <span id="yr"></span> Prudhvi Raj</span><span>Hyderabad, Telangana, India</span></footer>
+  </main>
+</div>
+
+<nav class="tabbar lg" data-glass="bar" aria-label="Sections"><span class="thumb lg" data-glass="clear" aria-hidden="true"></span>
+  <a href="#top" class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2 2.8 11a1 1 0 0 0 1.3 1.5l.9-.8V20a1 1 0 0 0 1 1h4v-5.5h4V21h4a1 1 0 0 0 1-1v-8.3l.9.8a1 1 0 0 0 1.3-1.5Z"/></svg><span>Home</span></a>
+  <a href="#experience"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3h6a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v4H2V8a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2Zm0 3h6V5H9Zm-7 8h8v1.5h4V14h8v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg><span>Work</span></a>
+  <a href="#apps"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2.4"/><rect x="13" y="3" width="8" height="8" rx="2.4"/><rect x="3" y="13" width="8" height="8" rx="2.4"/><rect x="13" y="13" width="8" height="8" rx="2.4"/></svg><span>Projects</span></a>
+  <a href="#skills"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 9l-5.3 4.1L17.6 20 12 16.2 6.4 20l1.9-6.9L3 9l6.8-.7Z"/></svg><span>Toolkit</span></a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v.4l-10 6.2L2 6.4V6a2 2 0 0 1 2-2Zm-2 4.8 9.5 5.9a1 1 0 0 0 1 0L22 8.8V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg><span>Contact</span></a>
+</nav>
+
+<script>
+const root=document.documentElement;
+document.getElementById('yr').textContent=new Date().getFullYear();
+const tick=()=>{const n=new Date(),t=n.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false});
+  document.querySelectorAll('.ck').forEach(e=>e.textContent=t);
+  document.getElementById('date').textContent=n.toLocaleDateString('en-GB',{timeZone:'Asia/Kolkata',weekday:'long',day:'numeric',month:'long'})};
+tick();setInterval(tick,15000);
+const wv=document.getElementById('wave');
+for(let i=0;i<52;i++){const b=document.createElement('i');b.style.animationDelay=(-Math.random()*1.3).toFixed(2)+'s';b.style.animationDuration=(.8+Math.random()*.9).toFixed(2)+'s';wv.appendChild(b)}
+
+/* ---------- Dynamic Island ---------- */
+const isl=document.getElementById('island');
+const setIsl=o=>{isl.classList.toggle('open',o);isl.setAttribute('aria-expanded',o)};
+isl.addEventListener('click',e=>{if(!e.target.closest('a'))setIsl(!isl.classList.contains('open'))});
+isl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setIsl(!isl.classList.contains('open'))}if(e.key==='Escape')setIsl(false)});
+if(matchMedia('(hover:hover)').matches){isl.addEventListener('mouseenter',()=>setIsl(true));isl.addEventListener('mouseleave',()=>setIsl(false))}
+document.addEventListener('click',e=>{if(!isl.contains(e.target))setIsl(false)});
+
+/* ---------- Appearance menu ---------- */
+const menu=document.getElementById('menu'),ab=document.getElementById('appBtn');
+const setMenu=o=>{menu.dataset.open=o;ab.setAttribute('aria-expanded',o)};
+ab.onclick=e=>{e.stopPropagation();setMenu(menu.dataset.open!=='true')};
+document.addEventListener('click',e=>{if(!menu.contains(e.target))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+function syncAppearance(){
+  menu.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===root.dataset.theme));
+  menu.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===root.dataset.wall));
+}
+menu.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{root.dataset.theme=b.dataset.mode;try{localStorage.setItem('pr-glass-theme',b.dataset.mode)}catch(e){}syncAppearance()});
+menu.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{root.dataset.wall=b.dataset.w;try{localStorage.setItem('pr-lg-wall',b.dataset.w)}catch(e){}syncAppearance()});
+syncAppearance();
+
+/* ---------- light on the glass rims shifts gently as you scroll ---------- */
+
+
+/* ---------- Liquid Glass refraction (Chromium: SVG displacement inside backdrop-filter) ----------
+   Each glass element gets a displacement map its own size: neutral in the middle, strongest at the
+   rounded rim, pointing inward, so what is behind bends and magnifies around the edges like a lens.
+   Other browsers keep the CSS fallback above. */
+const UA=navigator.userAgent;
+const chromium=!!(navigator.userAgentData&&navigator.userAgentData.brands.some(b=>/Chromium/.test(b.brand)))&&!/iPhone|iPad/.test(UA);
+if(chromium){
+  const NS='http://www.w3.org/2000/svg',defs=document.getElementById('lgdefs'),cache=new Map();let n=0;
+  function mapURL(W,H,R,BZ){
+    const q=W*H>40000?2:1,w=Math.ceil(W/q),h=Math.ceil(H/q),r=R/q,bz=BZ/q;
+    const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),im=x.createImageData(w,h),d=im.data;
+    const hw=w/2,hh=h/2;
+    for(let j=0;j<h;j++)for(let i=0;i<w;i++){
+      const px=i+.5-hw,py=j+.5-hh,qx=Math.abs(px)-(hw-r),qy=Math.abs(py)-(hh-r);
+      const ox=Math.max(qx,0),oy=Math.max(qy,0),ol=Math.hypot(ox,oy);
+      const e=-(ol+Math.min(Math.max(qx,qy),0)-r);
+      let nx=0,ny=0,m=0;
+      if(e>=0&&e<bz){
+        if(qx>0&&qy>0){nx=ox/ol;ny=oy/ol}else if(qx>qy){nx=1}else{ny=1}
+        const t=1-e/bz;m=t*t*(.55+.45*t);
+      }
+      const k=(j*w+i)*4;
+      d[k]=128-Math.sign(px)*nx*m*127;d[k+1]=128-Math.sign(py)*ny*m*127;d[k+2]=128;d[k+3]=255;
+    }
+    x.putImageData(im,0,0);return c.toDataURL();
+  }
+  function filterFor(w,h,r,bz,scale,blur,sat,ca){
+    const key=[w,h,r,bz,scale,blur,sat,ca].join('_');if(cache.has(key))return cache.get(key);
+    const id='lg'+(n++),f=document.createElementNS(NS,'filter');
+    f.setAttribute('id',id);f.setAttribute('x','0');f.setAttribute('y','0');f.setAttribute('width',w);f.setAttribute('height',h);
+    f.setAttribute('filterUnits','userSpaceOnUse');f.setAttribute('color-interpolation-filters','sRGB');
+    f.innerHTML=`<feGaussianBlur in="SourceGraphic" stdDeviation="${blur}" result="b"/>
+      <feImage href="${mapURL(w,h,r,bz)}" x="0" y="0" width="${w}" height="${h}" result="m" preserveAspectRatio="none"/>
+      ${ca?`<feDisplacementMap in="b" in2="m" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+      <feColorMatrix in="d1" type="matrix" values="1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .3333 0" result="cr"/>
+      <feDisplacementMap in="b" in2="m" scale="${scale*1.12}" xChannelSelector="R" yChannelSelector="G" result="d2"/>
+      <feColorMatrix in="d2" type="matrix" values="0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 .3333 0" result="cg"/>
+      <feDisplacementMap in="b" in2="m" scale="${scale*1.24}" xChannelSelector="R" yChannelSelector="G" result="d3"/>
+      <feColorMatrix in="d3" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 .3334 0" result="cb"/>
+      <feComposite in="cr" in2="cg" operator="arithmetic" k2="1" k3="1" result="rg"/><feComposite in="rg" in2="cb" operator="arithmetic" k2="1" k3="1" result="sum"/><feColorMatrix in="sum" type="matrix" values="3 0 0 0 0 0 3 0 0 0 0 0 3 0 0 0 0 0 1 0" result="d"/>`
+      :`<feDisplacementMap in="b" in2="m" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="d"/>`}
+      <feColorMatrix in="d" type="saturate" values="${sat}"/>`;
+    defs.appendChild(f);cache.set(key,id);return id;
+  }
+  function glass(el){
+    const w=el.offsetWidth,h=el.offsetHeight;if(!w||!h)return;
+    const r=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,w/2,h/2);
+    const mode=el.dataset.glass,clear=mode==='clear'||mode==='bar';
+    const bz=Math.max(6,Math.min(clear?Math.min(h*.45,r+6,26):Math.min(r*.85,28),w/2,h/2));
+    const scale=clear?Math.min(64,Math.max(24,h*.9)):30;
+    const id=filterFor(w,h,Math.round(r),Math.round(bz),Math.round(scale),0,clear?1.6:1.4,false);
+    el.style.backdropFilter=el.style.webkitBackdropFilter=`url(#${id})`;
+  }
+  const ro=new ResizeObserver(es=>es.forEach(e=>glass(e.target)));
+  document.querySelectorAll('.lg[data-glass],.lg.card').forEach(el=>{if(!el.closest('.chips,.langs')&&!el.hasAttribute('data-frost'))ro.observe(el)});
+}
+
+/* ---------- droplet thumbs (segmented control + tab bar) ---------- */
+function moveThumb(container,target,pop){
+  const th=container.querySelector('.thumb'),cr=container.getBoundingClientRect(),tr=target.getBoundingClientRect();
+  th.style.width=tr.width+'px';th.style.transform=`translateX(${tr.left-cr.left-5}px)`;
+  if(pop){th.classList.remove('pop');void th.offsetWidth;th.classList.add('pop')}
+}
+const seg=document.querySelector('.seg'),tabs=[...seg.querySelectorAll('[role=tab]')];
+function pick(t,pop){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});moveThumb(seg,t,pop)}
+tabs.forEach((t,i)=>{t.onclick=()=>pick(t,true);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const o=tabs[(i+1)%2];pick(o,true);o.focus()}}});
+
+const bar=document.querySelector('.tabbar'),links=[...bar.querySelectorAll('a')];
+let cur=links[0];
+function setTab(a){links.forEach(l=>l.classList.toggle('on',l===a));moveThumb(bar,a,true);cur=a}
+const secs=links.map(l=>document.querySelector(l.getAttribute('href')));
+function spy(){let best=links[0];const mid=innerHeight*.4;secs.forEach((s,i)=>{if(i&&s&&s.getBoundingClientRect().top<mid)best=links[i]});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)best=links[links.length-1];if(best!==cur)setTab(best)}
+addEventListener('scroll',spy,{passive:true});
+function layout(){pick(tabs.find(t=>t.getAttribute('aria-selected')==='true'),false);moveThumb(bar,cur,false)}
+addEventListener('resize',layout);document.fonts&&document.fonts.ready.then(layout);layout();spy();
+</script>
+<style>
+#styleSwitch{background:color-mix(in srgb,var(--base) 70%,transparent)!important;backdrop-filter:saturate(180%)!important;-webkit-backdrop-filter:saturate(180%)!important;color:var(--text)!important;border-color:rgba(255,255,255,.35)!important}
+@media (max-width:900px){#styleSwitch{left:auto!important;right:14px!important;bottom:calc(96px + env(safe-area-inset-bottom))!important;width:46px;height:46px;padding:0!important;justify-content:center;font-size:0!important;gap:0!important}#styleSwitch svg{width:20px;height:20px}}
+</style>
+<a href="../index.html" id="styleSwitch" aria-label="Change portfolio style" title="Change style" style="position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(18,18,20,.82);color:#fff;font:600 13px/1 system-ui,-apple-system,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px -8px rgba(0,0,0,.5);transition:transform .2s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Change style</a>
+<script>(function(){var s=document.getElementById('styleSwitch');if(window.top!==window){s.remove();return}s.onmouseenter=function(){s.style.transform='translateY(-2px)'};s.onmouseleave=function(){s.style.transform=''}})();</script>
+</body>
+</html>

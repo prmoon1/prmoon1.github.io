@@ -23,7 +23,7 @@ h1 i{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em;
 .ask{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px;border-top:1px solid var(--edge);padding-top:26px}
 .ask h2{font-size:24px;font-weight:600;letter-spacing:-.02em}
 .ask p{color:var(--mute);font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .opt{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--edge);border-radius:20px;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;position:relative}
 .opt:hover,.opt:focus-visible{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 24px 50px -24px var(--accent);outline:none}
 .shot{position:relative;aspect-ratio:10/13;overflow:hidden;background:var(--sbg);border-bottom:1px solid var(--edge)}
@@ -45,10 +45,12 @@ h1 i{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em;
 .o2{--accent:#ff4d00;--sbg:#f2efe8;--sink:#aaa}
 .o3{--accent:#22d3ee;--sbg:#06070b;--sink:#333}
 .o4{--accent:#ff5ca8;--sbg:#fff8e7;--sink:#bbb}
+.o5{--accent:#0a84ff;--sbg:#eef0f7;--sink:#aaa}
 footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin-top:40px;padding-top:20px;border-top:1px solid var(--edge)}
 footer a:hover{color:var(--text)}
 footer a{white-space:nowrap}
-@media (max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1180px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.shot{aspect-ratio:16/11}header{grid-template-columns:1fr;gap:16px}.me{width:72px;height:72px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -64,29 +66,34 @@ footer a{white-space:nowrap}
   </header>
 
   <div class="ask">
-    <div><h2>How would you like to read it?</h2><p>Same content in four styles. Pick the one you enjoy; you can switch any time.</p></div>
+    <div><h2>How would you like to read it?</h2><p>Same content in five styles. Pick the one you enjoy; you can switch any time.</p></div>
   </div>
 
   <main class="grid">
+    <a class="opt o5" href="glasshouse/index.html" data-style="glasshouse">
+      <span class="last">Last viewed</span>
+      <div class="shot"><div class="ph">Glass House</div><iframe data-src="glasshouse/index.html" title="Glass House style preview" tabindex="-1" aria-hidden="true"></iframe></div>
+      <div class="info"><span class="k">01 · Glass House</span><b>Liquid glass</b><span>Clear iOS-style glass that bends what's behind it, a Dynamic Island, lock-screen clock and light/dark modes.</span><span class="go">Read in Glass House <em>→</em></span></div>
+    </a>
     <a class="opt o1" href="classic/index.html" data-style="classic">
       <span class="last">Last viewed</span>
       <div class="shot"><div class="ph">Classic</div><iframe data-src="classic/index.html" title="Classic style preview" tabindex="-1" aria-hidden="true"></iframe></div>
-      <div class="info"><span class="k">01 · Classic</span><b>Dark &amp; bold</b><span>Black and yellow, your photo assembling from pixels, animated project scenes.</span><span class="go">Read in Classic <em>→</em></span></div>
+      <div class="info"><span class="k">02 · Classic</span><b>Dark &amp; bold</b><span>Black and yellow, your photo assembling from pixels, animated project scenes.</span><span class="go">Read in Classic <em>→</em></span></div>
     </a>
     <a class="opt o2" href="editorial/index.html" data-style="editorial">
       <span class="last">Last viewed</span>
       <div class="shot"><div class="ph">Editorial</div><iframe data-src="editorial/index.html" title="Editorial style preview" tabindex="-1" aria-hidden="true"></iframe></div>
-      <div class="info"><span class="k">02 · Editorial</span><b>Magazine</b><span>Light paper, giant type and serif accents, a project index with hover previews.</span><span class="go">Read in Editorial <em>→</em></span></div>
+      <div class="info"><span class="k">03 · Editorial</span><b>Magazine</b><span>Light paper, giant type and serif accents, a project index with hover previews.</span><span class="go">Read in Editorial <em>→</em></span></div>
     </a>
     <a class="opt o3" href="bento/index.html" data-style="bento">
       <span class="last">Last viewed</span>
       <div class="shot"><div class="ph">Bento</div><iframe data-src="bento/index.html" title="Bento style preview" tabindex="-1" aria-hidden="true"></iframe></div>
-      <div class="info"><span class="k">03 · Bento</span><b>Glass dashboard</b><span>Frosted cards on a drifting aurora, a live clock and voice waveform.</span><span class="go">Read in Bento <em>→</em></span></div>
+      <div class="info"><span class="k">04 · Bento</span><b>Glass dashboard</b><span>Frosted cards on a drifting aurora, a live clock and voice waveform.</span><span class="go">Read in Bento <em>→</em></span></div>
     </a>
     <a class="opt o4" href="brutal/index.html" data-style="brutal">
       <span class="last">Last viewed</span>
       <div class="shot"><div class="ph">Neo-brutalist</div><iframe data-src="brutal/index.html" title="Neo-brutalist style preview" tabindex="-1" aria-hidden="true"></iframe></div>
-      <div class="info"><span class="k">04 · Neo-brutalist</span><b>Bright &amp; playful</b><span>Bold colors, thick borders, stickers and a taped-on polaroid.</span><span class="go">Read in Neo-brutalist <em>→</em></span></div>
+      <div class="info"><span class="k">05 · Neo-brutalist</span><b>Bright &amp; playful</b><span>Bold colors, thick borders, stickers and a taped-on polaroid.</span><span class="go">Read in Neo-brutalist <em>→</em></span></div>
     </a>
   </main>
 

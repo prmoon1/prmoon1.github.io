@@ -8,7 +8,7 @@
 <meta name="description" content="Prudhvi Raj — Audio, video and image AI expert, multilingual QA lead and AI builder. Ex-Amazon AGI, AI Tutor at SpaceXSI.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script>try{var d=document.documentElement,t=localStorage.getItem('pr-glass-theme'),w=localStorage.getItem('pr-lg-wall');if(t)d.dataset.theme=t;if(w==='grid'||w==='type'||w==='ribbons')d.dataset.wall=w}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('pr-glass-theme');if(t)d.dataset.theme=t}catch(e){}</script>
 <style>
 :root{--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,sans-serif;--blue:#0a84ff;--green:#30d158;--r:34px;--la:135deg}
 [data-theme=dark]{--base:#141833;--text:#fff;--mute:rgba(255,255,255,.72);--tint:rgba(20,24,52,.12);--ctint:rgba(255,255,255,.06);--shadow:rgba(0,0,0,.4);--rimA:.7;--rimB:.12;--blob:.9;--accent:#64d2ff}
@@ -425,7 +425,7 @@ function syncAppearance(){
   menu.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===root.dataset.wall));
 }
 menu.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{root.dataset.theme=b.dataset.mode;try{localStorage.setItem('pr-glass-theme',b.dataset.mode)}catch(e){}syncAppearance()});
-menu.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{root.dataset.wall=b.dataset.w;try{localStorage.setItem('pr-lg-wall',b.dataset.w)}catch(e){}syncAppearance()});
+menu.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{root.dataset.wall=b.dataset.w;syncAppearance()});
 syncAppearance();
 
 /* ---------- light on the glass rims shifts gently as you scroll ---------- */
